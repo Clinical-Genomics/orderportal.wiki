@@ -4,6 +4,7 @@
 ## Placing an order for new samples
 ### Sequencing and Scout delivery
 
+###[[Sequencing and fastq delivery]]
 
 ### Adding new family members to an existing family
 ### Externally sequenced samples for Scout delivery
