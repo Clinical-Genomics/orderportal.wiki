@@ -9,7 +9,9 @@ Only sequencing and raw data delivery (no analysis).
 Select the **Sequencing** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/ext1.png)
 
-Press the add sample button and fill in the information as prompted. For **tumour sample** please remember to change "Is sample from a tumour"?
+Press the add sample button and fill in the information as prompted. The fields marked in red in screenshot below needs to be filled in. For **tumour sample** please remember to change "Is sample from a tumour"?
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/fastq1.png)
 
 ### Adding new family members to an existing family
 ### Externally sequenced samples for Scout delivery
