@@ -4,6 +4,7 @@
 ### Sequencing and Scout delivery
 ### Sequencing and fastq delivery
 Only sequencing and raw data delivery (no analysis).
+[[Reruns]]
 
 #### Filling out the web form
 Select the **Sequencing** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
