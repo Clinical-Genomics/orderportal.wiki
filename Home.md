@@ -5,7 +5,7 @@
 ### Sequencing and fastq delivery
 ### Adding new family members to an existing family
 ### Externally sequenced samples for Scout delivery
-![](orderportal/Screen Shot 2018-01-10 at 10.00.57 AM.png)
+![](orderportal/ext1.png)
 
 ### Ready-made libraries (RML)
 ### Microbial samples
