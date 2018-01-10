@@ -3,9 +3,25 @@
 ## Placing an order for new samples
 ### Sequencing and Scout delivery
 ### Sequencing and fastq delivery
+Only sequencing and raw data delivery (no analysis).
+
+#### Filling out the web form
+Select the **Sequencing** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/ext1.png)
+
+Press the add sample button and fill in the information as prompted. For **tumour sample** please remember to change "Is sample from a tumour"?
+
 ### Adding new family members to an existing family
 ### Externally sequenced samples for Scout delivery
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/ext1.png)
+If you want to order analysis of data sequenced outside of Clinical Genomics. The fastq files need to be provided before analysis can take place.
+
+#### Filling out the web form
+
+
+
+
+#### Using an order form
+[Orderforms](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Use the _Order form for samples not sequenced at Clinical Genomics_.
 
 ### Ready-made libraries (RML)
 ### Microbial samples
