@@ -1,5 +1,6 @@
 # Clinical Genomics orderportal
 
+## 
 ## Placing an order for new samples
 ### Sequencing and Scout delivery
 ### Sequencing and fastq delivery
@@ -18,7 +19,9 @@ Add more samples or submit the order.
 #### Using an orderform
 [Orderforms](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Download and use the file named _Order form_.
 
+Submit your orderform using the _upload orderform_ field. Information on how to fill in the orderform can be found in the information tab in the orderform.
 
+If information is missing in the orderform this must be filled in using the web form. Just correct the issued and save the sample/samples.
 
 ### Adding new family members to an existing family
 ### Externally sequenced samples for Scout delivery
