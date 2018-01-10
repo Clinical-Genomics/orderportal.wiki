@@ -5,7 +5,7 @@
 ### Sequencing and fastq delivery
 ### Adding new family members to an existing family
 ### Externally sequenced samples for Scout delivery
-![](orderportal/ext1.png)
+![](https://github.com/Clinical-Genomics/orderportal/ext1.png)
 
 ### Ready-made libraries (RML)
 ### Microbial samples
