@@ -7,9 +7,9 @@
 If you want to order analysis of data sequenced outside of Clinical Genomics. The fastq files need to be provided before analysis can take place.
 ### Sequencing and fastq delivery
 [[Sequencing and fastq delivery]]
-
 ### Ready-made libraries (RML)
 ### Microbial samples
+
 
 
 ## Placing an order for re-runs (in case of changes)
