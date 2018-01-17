@@ -7,6 +7,10 @@
 [[Sequencing and fastq delivery]]
 
 ### Adding new family members to an existing family
+## Placing an order for re-runs (in case of changes)
+
+[[Reruns]]
+
 ### Externally sequenced samples for Scout delivery
 If you want to order analysis of data sequenced outside of Clinical Genomics. The fastq files need to be provided before analysis can take place.
 
@@ -27,5 +31,4 @@ If you want to order analysis of data sequenced outside of Clinical Genomics. Th
 
 ### New family, existing samples
 ### Existing family, changed family structure
-
 
