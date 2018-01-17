@@ -19,6 +19,7 @@ If a case should be re-analysed with any type of change the re-run should be ord
 [[Reruns]]
 
 ### Adding new family members to an existing family
+[[Adding family members]]
 ### Existing family, new gene list
 ### New family, existing samples
 ### Existing family, changed family structure
