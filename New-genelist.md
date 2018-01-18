@@ -1,4 +1,4 @@
-To order a new analysis of an already analyzed family, with an update of the gentlest.
+To order a new analysis of an already analyzed family, with an update of the genelist (or gene panel)
 
 #### Filling out the web form
 Select the **Sequencing and Scout analysis** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
@@ -12,4 +12,3 @@ Press the add family button and use the same family-id that was used for the fir
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/rerun2.png)
 
 Choose a new gene panel for the family and submit the order.
-
