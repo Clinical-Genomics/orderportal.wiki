@@ -12,11 +12,12 @@ If you want to order analysis of data sequenced outside of Clinical Genomics. Th
 [[Externally sequenced samples]]
 
 * ### Sequencing and fastq delivery
-Only sequencing will be done, NO analysis. 
+Only library preparation and sequencing will be done, NO analysis. 
 
 [[Sequencing and fastq delivery]]
 
 * ### Ready-made libraries (RML)
+No library preparation will be done, ONLY sequencing. 
 [[Ready-made libraries]]
 
 * ### Microbial samples
