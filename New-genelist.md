@@ -11,4 +11,4 @@ Press the add family button and use the same family-id that was used for the fir
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/rerun2.png)
 
-Add more samples or submit the order.
+Choose a new genelist and submit the order.
