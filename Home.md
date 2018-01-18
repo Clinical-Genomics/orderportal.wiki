@@ -6,20 +6,20 @@
 
 [[Sequencing and Scout delivery]]
 
-### Externally sequenced samples for Scout delivery
+* ### Externally sequenced samples for Scout delivery
 If you want to order analysis of data sequenced outside of Clinical Genomics. The fastq files need to be provided before analysis can take place.
 
 [[Externally sequenced samples]]
 
-### Sequencing and fastq delivery
+* ### Sequencing and fastq delivery
 Only sequencing will be done, NO analysis. 
 
 [[Sequencing and fastq delivery]]
 
-### Ready-made libraries (RML)
+* ### Ready-made libraries (RML)
 [[Ready-made libraries]]
 
-### Microbial samples
+* ### Microbial samples
 [[Microbial samples]]
 
 
@@ -27,16 +27,16 @@ Only sequencing will be done, NO analysis.
 ## Placing an order for re-runs (in case of changes)
 If a case should be re-analysed with any type of change the re-run should be ordered through the orderportal. For re-runs with no changes to family or gene list use the Scout re-run function.
 
-### New family that holds existing samples
+* ### New family that holds existing samples
 [[New family]]
 
-### Adding new family members to an existing family
+* ### Adding new family members to an existing family
 [[Adding family members]]
 
-### Existing family, new gene list
+* ### Existing family, new gene list
 [[New genelist]]
 
-### Existing family, changed family structure
+* ### Existing family, changed family structure
 [[Changed family structure]]
 
 #### Filling out the web form
