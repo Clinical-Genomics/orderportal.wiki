@@ -5,7 +5,7 @@ Select the **Sequencing and Scout analysis** option in the dropdown menu. Fill i
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/rerun1.png)
 
-Press the add family button and use the same family-id that was used for the first order for this case.  A dropdownlist with Existing families will show up where the family can be chosen.
+Press the add family button and use the same family-id that was used for the first order for this case.  A dropdownlist with **Existing families** will show up where the family can be chosen.
  
 
 
