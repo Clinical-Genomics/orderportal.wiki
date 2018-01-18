@@ -3,14 +3,17 @@
 ## 
 ## Placing an order for new samples
 ### Sequencing and Scout delivery
+
 [[Sequencing and Scout delivery]]
 
 ### Externally sequenced samples for Scout delivery
 If you want to order analysis of data sequenced outside of Clinical Genomics. The fastq files need to be provided before analysis can take place.
+
 [[Externally sequenced samples]]
 
 ### Sequencing and fastq delivery
 Only sequencing will be done, NO analysis. 
+
 [[Sequencing and fastq delivery]]
 
 ### Ready-made libraries (RML)
