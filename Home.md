@@ -32,9 +32,12 @@ If a case should be re-analysed with any type of change the re-run should be ord
 
 ### Adding new family members to an existing family
 [[Adding family members]]
+
 ### Existing family, new gene list
+[[New genelist]]
 
 ### Existing family, changed family structure
+[[Changed family structure]]
 
 #### Filling out the web form
 #### Using an order form
