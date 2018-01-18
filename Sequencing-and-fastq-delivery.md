@@ -3,7 +3,7 @@ Only sequencing and raw data delivery (no analysis).
 
 #### Filling out the web form
 Select the **Sequencing** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/ext1.png)
+
 
 Press the add sample button and fill in the information as prompted. The fields marked in red in screenshot below needs to be filled in. For **tumour sample** please remember to change "Is sample from a tumour"? Save the sample when happy. 
 
