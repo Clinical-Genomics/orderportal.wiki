@@ -16,18 +16,18 @@ Only sequencing will be done, NO analysis.
 ## Placing an order for re-runs (in case of changes)
 If a case should be re-analysed with any type of change the re-run should be ordered through the orderportal. For re-runs with no changes to family or gene list use the Scout re-run function.
 
-[[Reruns]]
+### New family that holds existing samples
+[[New family]]
 
 ### Adding new family members to an existing family
 [[Adding family members]]
 ### Existing family, new gene list
-### New family, existing samples
+
 ### Existing family, changed family structure
 
 #### Filling out the web form
 #### Using an order form
 [Orderforms](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Use the _Order form for samples not sequenced at Clinical Genomics_.
-
 
 
 
