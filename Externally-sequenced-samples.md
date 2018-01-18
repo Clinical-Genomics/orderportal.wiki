@@ -7,7 +7,7 @@ Select the **Scout analysis of external samples** option in the dropdown menu. F
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/ext1.png)
 
-Press the add sample button and fill in the information as prompted. 
+Press the add family button and fill in the information as prompted. 
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/fastq2.png)
 
