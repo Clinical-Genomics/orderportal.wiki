@@ -29,7 +29,7 @@ No library preparation will be done, ONLY sequencing.
 ## Placing an order for re-runs (in case of changes)
 If a case should be re-analysed with any type of change the re-run should be ordered through the orderportal. For re-runs with no changes to family or gene list use the Scout re-run function.
 
-* ### New family that holds existing samples
+* ### New family (family-id) that holds existing samples
 [[New family]]
 
 * ### Adding new family members to an existing family
