@@ -12,3 +12,5 @@ Press the add family button and fill in the information as prompted.
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/fastq2.png)
 
 Add sample/samples to this family.
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/external_sample.png)
