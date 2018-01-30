@@ -16,6 +16,9 @@ Add sample/samples to your family
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_sample.png)
 
 
+Please note that mother and father can't be chosen before these samples have been added to the family. As a mother only a female sample can be chosen and as father only a male sample can be chosen. 
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_mom_dad.png)
 
 
 
