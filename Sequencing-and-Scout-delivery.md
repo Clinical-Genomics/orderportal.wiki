@@ -30,8 +30,9 @@ For example to add parents (or another family member) to an already sequenced sa
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_fam.png)
 
+This adds the already existing sample to the order. Add the new samples to the family. Then **edit the mother/father fields for the index-patient** to create the pedigree-structure.
 
-
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/new_parents.png)
 
 #### Using an orderform
 [Orderforms](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Download and use the file named _Order form_.
