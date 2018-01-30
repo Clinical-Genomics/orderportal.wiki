@@ -14,3 +14,5 @@ Press the add family button and fill in the information as prompted.
 Add sample/samples to this family.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/external_sample.png)
+
+Add more families/samples or **SUBMIT** the order.
