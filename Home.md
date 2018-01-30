@@ -1,7 +1,6 @@
 # Clinical Genomics orderportal
 
-## 
- <span style="color:red">##Placing an order for new samples</span>
+## +++Placing an order for new samples
 * ### Sequencing and Scout delivery
 
 [[Sequencing and Scout delivery]]
