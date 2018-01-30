@@ -31,9 +31,6 @@ If a case should be re-analysed with any type of change the re-run should be ord
 * ### New family (family-id) that holds existing samples
 [[New family]]
 
-* ### Adding new family members to an existing family
-[[Adding family members]]
-
 * ### Existing family, new gene list
 [[New genelist]]
 
