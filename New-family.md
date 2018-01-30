@@ -11,3 +11,4 @@ Type in the sample name in the samplefield and select **Existing samples** from 
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample.png)
 
+Add more families/samples or **SUBMIT** the order.
