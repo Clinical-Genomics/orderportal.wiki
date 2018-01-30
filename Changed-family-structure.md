@@ -4,3 +4,4 @@ Editing of an existing family. For example changing the affected-status for an i
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_fam.png)
 
+Make the changes to the family/samples and submit the order.
