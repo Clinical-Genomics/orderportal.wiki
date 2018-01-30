@@ -21,7 +21,12 @@ Please note that mother and father can't be chosen before these samples have bee
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_mom_dad.png)
 
 
+
 Add more families/samples or **SUBMIT** the order.
+
+
+### Adding new samples to an existing family
+For example to add parents to an already sequenced sample. 
 
 
 #### Using an orderform
