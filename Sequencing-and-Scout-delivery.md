@@ -7,10 +7,15 @@ Select the **Sequencing and Scout analysis** option in the dropdown menu. Fill i
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_order.png)
 
 Press the add family button and fill in the information as prompted. 
+If your **gene panel is missing** from the selectable list, **please contact us**.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_fam.png)
 
-If your gene panel is missing from the selectable list, please contact us.
+Add sample/samples to your family
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_sample.png)
+
+
 
 
 
