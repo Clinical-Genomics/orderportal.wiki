@@ -21,12 +21,16 @@ Please note that mother and father can't be chosen before these samples have bee
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_mom_dad.png)
 
 
-
 Add more families/samples or **SUBMIT** the order.
 
 
 ### Adding new samples to an existing family
-For example to add parents to an already sequenced sample. 
+For example to add parents (or another family member) to an already sequenced sample. 
+**Important!** The existing family-id must be used. Type in your family-id in the family name field and select the family from **Existing families** dropdown.
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_fam.png)
+
+
 
 
 #### Using an orderform
