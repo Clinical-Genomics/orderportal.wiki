@@ -7,3 +7,19 @@ Select the **Sequencing and Scout analysis** option in the dropdown menu. Fill i
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_order.png)
 
 Press the add family button and fill in the information as prompted. 
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_fam.png)
+
+If your gene panel is missing from the selectable list, please contact us.
+
+
+
+
+
+
+#### Using an orderform
+[Orderforms](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Download and use the file named _Order form_.
+
+Submit your orderform using the _upload orderform_ field. Information on how to fill in the orderform can be found in the information tab in the orderform.
+
+If information is missing in the orderform this must be filled in using the web form. Just correct the issued and save the sample/samples.
