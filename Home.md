@@ -1,7 +1,7 @@
 # Clinical Genomics orderportal
 
 ## 
-## ```Placing an order for new samples```
+## <span style="color:red">Placing an order for new samples</span>
 * ### Sequencing and Scout delivery
 
 [[Sequencing and Scout delivery]]
@@ -44,6 +44,5 @@ If a case should be re-analysed with any type of change the re-run should be ord
 #### Filling out the web form
 #### Using an order form
 [Orderforms](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Use the _Order form for samples not sequenced at Clinical Genomics_.
-
 
 
