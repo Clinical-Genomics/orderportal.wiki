@@ -1,5 +1,7 @@
 # Clinical Genomics orderportal
 
+The naming of the order has no restrictions, but if you start the order name with # this will indicate that you do not want to open a new ticket in Support Systems.
+
 ## +++ Placing an order for NEW samples +++
 * ### Sequencing and Scout delivery
 
