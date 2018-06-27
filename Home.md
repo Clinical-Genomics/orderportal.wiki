@@ -29,8 +29,15 @@ No library preparation will be done, ONLY sequencing.
 
 
 
-## Placing an order for RE-RUNS (in case of changes)
-If a case should be re-analysed with any type of change the re-run should be ordered through the orderportal. For re-runs with no changes to family or gene list use the Scout re-run function.
+## Placing an order for RE-RUNS of **own** samples (in case of changes)
+If a case (from your own institute) should be re-analysed with any type of changes, the re-run should be ordered through the orderportal. The samples(s) should be found in the orderportal as "already existing samples". If the samples is not found as already existing samples, the order will be added as a new physical sample(s) which will be expected to be sent to us. 
+
+Re-run requests with a new gene panel can also be done by orderportal. The existing case (from your own institute) can be found in orderportal and the gene panel can be changed.
+
+## Placing an order for RE-RUNS of samples from **other** institutes
+
+If a case from another institute should be re-analyzed, the re-run should be requested through scout or by opening a new ticket in support system. The request **should not** be done through orderportal.
+
 
 * ### New family (family-id) that holds existing samples
 [[New family]]
