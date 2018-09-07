@@ -6,7 +6,7 @@ Ordering of sequencing and raw data delivery of microbial samples.
 
 Submit your orderform using the ***_upload orderform_*** field. Information on how to fill in the orderform can be found in the information tab in the orderform.
 After importing an orderform the samples will show up below the order section.
-The type of order and customer will be filled automatically if the orderform has been filled in correctly. Choose a name for the order and save the order. To connect the order to an existing ticket in SupportSystem, please name the order to #[TICKET_NUMBER]. 
+The type of order and customer will be filled automatically if the orderform has been filled in correctly. Choose a name for the order and save the order. To connect the order to an existing ticket in SupportSystem, please name the order to #[TICKET_NUMBER], example **#123456**. 
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
 
