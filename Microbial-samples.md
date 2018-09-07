@@ -12,7 +12,7 @@ The type of order and customer will be filled automatically if the orderform has
 
 To submit the order - press button **Submit**, a summary of the order will come up and needs a confirmation. After confirmation the order will be sent to Clinical Genomics.
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_4.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
 
 To add more samples to this order, either add them one by one by using the button ***_Add sample_*** or import another orderform.
 
