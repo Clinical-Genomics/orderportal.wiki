@@ -17,7 +17,7 @@ To submit the order - press button **Submit**. A summary of the order will come 
 
 To **add more samples** to this order, either add them one by one by using the button ***_Add sample_*** or import another orderform.
 
-Importing a 2nd orderform:
+Importing a **2nd orderform**
 If the samples are placed in 96-well plates it's important that the plates have identical ID's (plate names). If not, the orderportal will keep the samples in editing mode to allow you to edit this before the samples can be saved.
 The box for Well position will be red. See image below.
 
