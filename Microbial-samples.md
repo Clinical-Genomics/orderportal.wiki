@@ -9,6 +9,8 @@ After importing an orderform the samples will show up below the order section.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
 
+To add more samples to this order, either add them one by one by using the button ***_Add sample_*** or import another orderform.
+
 If information is missing in the orderform this must be filled in using the web form. Just correct the issued and save the sample/samples.
 
 ### Filling out the web form
