@@ -1,5 +1,5 @@
-### Orders of Microbial samples
-Orders of sequencing and raw data delivery of microbial samples.
+
+Ordering of sequencing and raw data delivery of microbial samples.
 
 ### Using an orderform
 [Orderforms](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Download and use the file named _Order form_.
