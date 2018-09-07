@@ -17,7 +17,7 @@ To submit the order - press button **Submit**. A summary of the order will come 
 
 To **add more samples** to this order, either add them one by one by using the button ***_Add sample_*** or import another orderform.
 
-**Important!**
+Loading another orderform:
 * Plate names must be unique
 
 
