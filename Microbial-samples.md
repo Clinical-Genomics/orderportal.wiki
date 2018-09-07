@@ -1,8 +1,6 @@
 ### Orders of Microbial samples
 Orders of sequencing and raw data delivery of microbial samples.
 
-
-
 #### Using an orderform
 [Orderforms](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Download and use the file named _Order form_.
 
@@ -12,7 +10,7 @@ If information is missing in the orderform this must be filled in using the web 
 
 #### Filling out the web form
 Select the **Microbial WGS** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
-To connect the order to an existing ticket in SupportSystem, please name the order to #<TICKET_NUMBER>. Otherwise the system will create a new ticket in SupportSystem named the same as this order.
+To connect the order to an existing ticket in SupportSystem, please name the order to #<TICKET_NUMBER>. Otherwise the system will create a new ticket in SupportSystem with a title the same as the name of the order.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_1.png)
 
