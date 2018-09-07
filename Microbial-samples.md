@@ -10,7 +10,7 @@ The type of order and customer will be filled automatically if the orderform has
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
 
-If information is missing in the orderform this must be filled in using the web form. Just correct the issues and save the sample/samples.
+If information is missing in the orderform this must be filled in using the web form - see next section. Correct the issues and save the sample/samples.
 To submit the order - press button **Submit**. A summary of the order will come up and needs a confirmation. After confirmation the order will be sent to Clinical Genomics.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
