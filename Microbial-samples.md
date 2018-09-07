@@ -14,7 +14,7 @@ To submit the order - press button **Submit**, a summary of the order will come 
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
 
-To add more samples to this order, either add them one by one by using the button ***_Add sample_*** or import another orderform.
+To **add more samples** to this order, either add them one by one by using the button ***_Add sample_*** or import another orderform.
 
 **Important!**
 * Plate names must be unique
