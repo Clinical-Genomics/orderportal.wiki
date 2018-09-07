@@ -7,9 +7,9 @@ To connect the order to an existing ticket in SupportSystem, please name the ord
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_1.png)
 
-Press the add sample button and fill in the information as prompted. The fields marked in red in screenshot below needs to be filled in. For **tumour sample** please remember to change "Is sample from a tumour"? Save the sample when happy. 
+Press the add sample button and fill in the information as prompted. The fields marked in red in screenshot below needs to be filled in. Save the sample when happy. 
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/fastq1.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_2.png)
 
 Add more samples or submit the order.
 
