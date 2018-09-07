@@ -10,6 +10,7 @@ The type of order and customer will be filled automatically if the orderform has
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
 
+If information is missing in the orderform this must be filled in using the web form. Just correct the issued and save the sample/samples.
 To submit the order - press button **Submit**, a summary of the order will come up and needs a confirmation. After confirmation the order will be sent to Clinical Genomics.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
@@ -19,7 +20,7 @@ To **add more samples** to this order, either add them one by one by using the b
 **Important!**
 * Plate names must be unique
 
-If information is missing in the orderform this must be filled in using the web form. Just correct the issued and save the sample/samples.
+
 
 ### Filling out the web form
 Select the **Microbial WGS** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
