@@ -3,7 +3,7 @@ Orders of sequencing and raw data delivery of microbial samples.
 
 #### Filling out the web form
 Select the **Microbial WGS** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
-To connect the order to an existing ticket in SupportSystem, please name the order to #[ticket number]. Otherwise the system will create a new ticket in SupportSystem named the same as this order.
+To connect the order to an existing ticket in SupportSystem, please name the order to #<TICKET_NUMBER>. Otherwise the system will create a new ticket in SupportSystem named the same as this order.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_1.png)
 
