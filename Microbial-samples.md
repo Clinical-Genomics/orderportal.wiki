@@ -19,8 +19,9 @@ To **add more samples** to this order, either add them one by one by using the b
 
 Importing a 2nd orderform:
 If the samples are placed in 96-well plates it's important that the plates have identical ID's (plate names). If not, the orderportal will keep the samples in editing mode to allow you to edit this before the samples can be saved.
+The box for Well position will be red. See image below.
 
-
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_6.png)
 
 ### Filling out the web form
 Select the **Microbial WGS** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
