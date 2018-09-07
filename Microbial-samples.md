@@ -6,6 +6,7 @@ Ordering of sequencing and raw data delivery of microbial samples.
 
 Submit your orderform using the ***_upload orderform_*** field. Information on how to fill in the orderform can be found in the information tab in the orderform.
 After importing an orderform the samples will show up below the order section.
+
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
 
 If information is missing in the orderform this must be filled in using the web form. Just correct the issued and save the sample/samples.
