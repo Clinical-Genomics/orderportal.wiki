@@ -39,9 +39,12 @@ The box for Well position will be red. See image below.
 
 
 ### Filling out the web form
-Give the order a name and select ***Microbial WGS*** as *Type* in the dropdown menu. To connect the order to an existing ticket in SupportSystem, please name the order with **#** followed by the **ticket number**, example **#123456**.
-Select your customerID from the dropdown menu *Customer*. It's also possible to add a general comment for the order in the *Comment on Ticket* field. 
-Press the ***Save*** button.
+
+#### Creating an order
+* Give the order a name and select ***Microbial WGS*** as *Type* in the dropdown menu. To connect the order to an existing ticket in SupportSystem, please name the order with **#** followed by the **ticket number**, example **#123456**.
+* Select your customerID from the dropdown menu *Customer*. 
+* It's also possible to add a general comment for the order in the *Comment on Ticket* field. 
+* Press the ***Save*** button.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_1.png)
 
