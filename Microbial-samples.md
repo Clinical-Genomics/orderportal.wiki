@@ -25,7 +25,7 @@ All samples present in the order form, will show up below the order section. Her
 To connect the order to an existing ticket in SupportSystem, please name the order with # followed by the ticket number, example **#123456**. 
 
 To submit the order, press the ***Submit order*** button. A summary of the order will come up, see image below, and needs a confirmation. 
-After confirmation the order will be sent to Clinical Genomics.
+If the summary seem correct, confirm it using the ***Are you sure?*** button, the order will then be sent to Clinical Genomics.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
 
