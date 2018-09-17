@@ -1,22 +1,28 @@
 
 Ordering of sequencing, raw data delivery and in some cases microSALT analysis, of microbial samples.
 
-When submitting an order it will be registered at Clinical Genomics and also create a ticket in Support System, through which all communication concerning the order can be held.
-If a ticket concerning the new order already exist, see information on how to connect them in the sections below.
+When submitting an order it will be registered at Clinical Genomics and also create a ticket in Support System. All communication concerning the order should be held through the created ticket.
+If a ticket concerning the new order already exist, see information in sections below, on how to connect them.
 
-An order can be submitted in two ways: using an Excel based *order form* that can be uploaded or by adding samples, one at the time, in our web form at the *Order portal*. Both ways are described below.
+An order can be submitted in two ways: using an Excel based *orderform* that can be uploaded or by adding samples, one at the time, in our web form at the *Orderportal*. Both ways are described below.
 
-### Using an order form
-The latest version of the order form can be found [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Download the file named ***Orderform for microbial samples WGS*** available as an attachment when pressing the link.
+### Using an orderform
+The latest version of the orderform can be found [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). 
+* Download the file named ***Orderform for microbial samples WGS*** available as an attachment when pressing the link.
+* Fill in information using all fields marked as *required* in the order form. 
+* If needed, use the non-required fields for extended information. 
 
-Fill in information using all fields marked as *required* in the order form. If needed, use the non-required fields for extended information. More guidance concerning how to fill in the order form can be found in the *Information* tab included in the order form.
+More guidance concerning how to fill in the order form can be found in the *Information* tab included in the orderform.
 
-When the order form is completed and saved, go to the [Order portal](https://clinical.scilifelab.se/order).
-Submit your orderform using the ***Upload orderform*** field. 
+* When the orderform is completed and saved, go to the [Orderportal](https://clinical.scilifelab.se/order).
+* Submit your orderform using the ***Upload orderform*** field. 
+* When submitting an orderform, the fields for *Type* and *Customer* will be filled automatically. 
+* Add a name for the order and press ***Save***.
 
-When submitting an order form, the fields for type of order and customer will be filled automatically. Choose a name for the order and press ***Save***.
-
-All samples present in the order form, will show up below the order section. Here it will be visualized if some fields in the order form is missing. If so, complete the order by correcting the errors directly in the Order portal and save the changes. Or, use the ***Reset order***, make changes in the order form and upload the changed version. If all samples are registered in a correct way, they are visualizes as in image below.
+* All samples present in the order form, will show up below the order section. Here it will be visualized if some fields in the order form is in-correct or missing. 
+* To correct the errors, make the changes directly in the Orderportal and press ***Save*** the changes. 
+* Or, use the ***Reset order***, make changes in the orderform and upload the changed version. 
+* If all samples are registered in a correct way, they are visualizes as in image below.
 
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
@@ -24,8 +30,9 @@ All samples present in the order form, will show up below the order section. Her
 
 To connect the order to an existing ticket in SupportSystem, please name the order with **#** followed by the **ticket number**, example **#123456**. 
 
-To submit the order, press the ***Submit order*** button. A summary of the order will come up, see image below, and needs a confirmation. 
-If the summary seem correct, confirm it using the ***Are you sure?*** button, the order will then be sent to Clinical Genomics.
+* To submit the order, press the ***Submit order*** button. 
+* A summary of the order will come up, see image below, and needs a confirmation. 
+* If the summary seem correct, confirm it using the ***Are you sure?*** button, the order will then be sent to Clinical Genomics.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
 
