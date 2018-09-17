@@ -4,29 +4,31 @@ Ordering of sequencing, raw data delivery and in some cases microSALT analysis, 
 When submitting an order it will be registered at Clinical Genomics and also create a ticket in Support System, through which all communication concerning the order can be held.
 If a ticket concerning the new order already exist, see information on how to connect them in the sections below.
 
-An order can be submitted in two ways: using an Excel based _order form_ that can be uploaded or by adding samples, one at the time, in our web form at the _Order portal_. Both ways are described below.
+An order can be submitted in two ways: using an Excel based *order form* that can be uploaded or by adding samples, one at the time, in our web form at the *Order portal*. Both ways are described below.
 
 ### Using an order form
-The latest version of the order form can be found [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Download the file named ***_Orderform for microbial samples WGS_*** available as an attachment when pressing the link.
+The latest version of the order form can be found [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Download the file named ***Orderform for microbial samples WGS*** available as an attachment when pressing the link.
 
-Fill in information using all fields marked as _required_ in the order form. If needed, use the non-required fields for extended information. More guidance concerning how to fill in the order form can be found in the _Information_ tab included in the order form.
+Fill in information using all fields marked as *required* in the order form. If needed, use the non-required fields for extended information. More guidance concerning how to fill in the order form can be found in the *Information* tab included in the order form.
 
 When the order form is completed and saved, go to the [Order portal](https://clinical.scilifelab.se/order).
-Submit your orderform using the ***_Upload orderform_*** field. 
+Submit your orderform using the ***Upload orderform*** field. 
 
-When submitting an order form, the fields for type of order and customer will be filled automatically. Choose a name for the order and press ***_Save_*** .
+When submitting an order form, the fields for type of order and customer will be filled automatically. Choose a name for the order and press ***Save***.
 
-All samples present in the order form, will show up below the order section. Here it will be visualized if some fields in the order form is missing. If so, complete the order by correcting the errors directly in the Order portal and save the changes. Or, use the ***_Reset order_*** , make changes in the order form and upload the changed version. If all samples are registered in a correct way, they are visualizes as in _Image 1_ below.
+All samples present in the order form, will show up below the order section. Here it will be visualized if some fields in the order form is missing. If so, complete the order by correcting the errors directly in the Order portal and save the changes. Or, use the ***Reset order***, make changes in the order form and upload the changed version. If all samples are registered in a correct way, they are visualizes as in *Image 1* below.
 
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
-    _Image 1_
+        *Image 1*
 
 To connect the order to an existing ticket in SupportSystem, please name the order with # followed by the ticket number, example **#123456**. 
 
-To submit the order - press button ***Submit***. A summary of the order will come up and needs a confirmation. After confirmation the order will be sent to Clinical Genomics.
+To submit the order, press the ***Submit order*** button. A summary of the order will come up, see *Image 2*, and needs a confirmation. 
+After confirmation the order will be sent to Clinical Genomics.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
+        *Image 2*
 
 To **add more samples** to this order, either add them one by one by using the button ***_Add sample_*** or import another orderform.
 
