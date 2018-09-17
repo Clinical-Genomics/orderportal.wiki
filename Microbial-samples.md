@@ -39,6 +39,7 @@ The box for Well position will be red. See image below.
 
 
 ### Filling out the web form
+Placing an order through the order portal is made in two steps: Creating an order and Adding samples to the order. Both steps are described in detail below.
 
 #### Creating an order
 * Give the order a name and select ***Microbial WGS*** as *Type* in the dropdown menu. To connect the order to an existing ticket in SupportSystem, please name the order with **#** followed by the **ticket number**, example **#123456**.
@@ -48,8 +49,17 @@ The box for Well position will be red. See image below.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_1.png)
 
+#### Add samples to the order
 Press the add sample button and fill in the information as prompted. The fields marked in red in screenshot below needs to be filled in. Save the sample when happy. 
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_2.png)
 
 Add more samples or submit the order.
+
+### Troubleshooting
+
+#### Uploading the order form doesn't work.
+* Please check that the latest version of the orderform is being used. Compere to the version found [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11).
+* Make sure that the the options in dropdown menus are used when available.
+* Copying and pasting in the orderform can destroy underlying formats. Download a new orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11) and try to add the information again.
+* If nothing of the above solution works or can be applied please contact Clinical Genomics through Support System.
