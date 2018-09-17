@@ -28,6 +28,7 @@ To submit the order, press the ***Submit order*** button. A summary of the order
 After confirmation the order will be sent to Clinical Genomics.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
+
 *Image 2*
 
 To add more samples to this order, either add them one by one by using the button ***_Add sample_*** or import another orderform.
