@@ -22,7 +22,7 @@ All samples present in the order form, will show up below the order section. Her
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
 
 
-To connect the order to an existing ticket in SupportSystem, please name the order with # followed by the ticket number, example **#123456**. 
+To connect the order to an existing ticket in SupportSystem, please name the order with **#** followed by the **ticket number**, example **#123456**. 
 
 To submit the order, press the ***Submit order*** button. A summary of the order will come up, see image below, and needs a confirmation. 
 If the summary seem correct, confirm it using the ***Are you sure?*** button, the order will then be sent to Clinical Genomics.
@@ -39,8 +39,9 @@ The box for Well position will be red. See image below.
 
 
 ### Filling out the web form
-Select the **Microbial WGS** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
-To connect the order to an existing ticket in SupportSystem, please name the order to #<TICKET_NUMBER>. Otherwise the system will create a new ticket in SupportSystem with a title the same as the name of the order.
+Give the order a name and select ***Microbial WGS*** as *Type* in the dropdown menu. To connect the order to an existing ticket in SupportSystem, please name the order with **#** followed by the **ticket number**, example **#123456**.
+Select your customerID from the dropdown menu *Customer*. It's also possible to add a general comment for the order in the *Comment on Ticket* field. 
+Press the ***Save*** button.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_1.png)
 
