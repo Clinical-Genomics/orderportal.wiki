@@ -16,31 +16,27 @@ Submit your orderform using the ***Upload orderform*** field.
 
 When submitting an order form, the fields for type of order and customer will be filled automatically. Choose a name for the order and press ***Save***.
 
-All samples present in the order form, will show up below the order section. Here it will be visualized if some fields in the order form is missing. If so, complete the order by correcting the errors directly in the Order portal and save the changes. Or, use the ***Reset order***, make changes in the order form and upload the changed version. If all samples are registered in a correct way, they are visualizes as in *Image 1* below.
+All samples present in the order form, will show up below the order section. Here it will be visualized if some fields in the order form is missing. If so, complete the order by correcting the errors directly in the Order portal and save the changes. Or, use the ***Reset order***, make changes in the order form and upload the changed version. If all samples are registered in a correct way, they are visualizes as in image below.
 
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
 
-*Image 1*
 
 To connect the order to an existing ticket in SupportSystem, please name the order with # followed by the ticket number, example **#123456**. 
 
-To submit the order, press the ***Submit order*** button. A summary of the order will come up, see *Image 2*, and needs a confirmation. 
+To submit the order, press the ***Submit order*** button. A summary of the order will come up, see image below, and needs a confirmation. 
 After confirmation the order will be sent to Clinical Genomics.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
-
-*Image 2*
 
 To add more samples to this order, either add them one by one by using the button ***_Add sample_*** or import another orderform.
 
 Importing a **2nd orderform**
 If the samples are placed in 96-well plates it's important that the plates have identical ID's (plate names). If not, the orderportal will keep the samples in editing mode to allow you to edit this before the samples can be saved.
-The box for Well position will be red. See **Image 3** below.
+The box for Well position will be red. See image below.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_6.png)
 
-**Image 3**
 
 ### Filling out the web form
 Select the **Microbial WGS** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
