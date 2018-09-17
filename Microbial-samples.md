@@ -50,11 +50,20 @@ Placing an order through the order portal is made in two steps: Creating an orde
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_1.png)
 
 #### Add samples to the order
-Press the ***Add sample*** button. and fill in the information as prompted. The fields marked in red in screenshot below needs to be filled in. Save the sample when happy. 
+* Press the ***Add sample*** button. 
+* Fill in the required information, marked with red borders in image below .
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_2.png)
 
-Add more samples or submit the order.
+* Comments and additional information (e.g. concentration and volume) connected to the specific sample can be added in remaining fields.
+* When all information concerning the specific sample is registered press the ***Save*** button. 
+* Keep on adding samples with the ***Add sample*** button.
+* When all samples are saved press the ***Submit order*** button. 
+* A summary of the order will come up, check if the summary seem correct.
+* When everything seem correct, send the order to Clinical Genomics by using the ***Are you sure?*** button.
+
+
+
 
 ### Troubleshooting
 
