@@ -28,7 +28,7 @@ More guidance concerning how to fill in the order form can be found in the *Info
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
 
 
-To connect the order to an existing ticket in SupportSystem, please name the order with **#** followed by the **ticket number**, example **#123456**. 
+To connect the order to an existing ticket in Support System, please name the order with **#** followed by the **ticket number**, example **#123456**. 
 
 * To submit the order, press the ***Submit order*** button. 
 * A summary of the order will come up, see image below, and needs a confirmation. 
@@ -49,7 +49,7 @@ The box for Well position will be red. See image below.
 Placing an order through the order portal is made in two steps: Creating an order and Adding samples to the order. Both steps are described in detail below.
 
 #### Creating an order
-* Give the order a name and select ***Microbial WGS*** as *Type* in the dropdown menu. To connect the order to an existing ticket in SupportSystem, please name the order with **#** followed by the **ticket number**, example **#123456**.
+* Give the order a name and select ***Microbial WGS*** as *Type* in the dropdown menu. To connect the order to an existing ticket in Support System, please name the order with **#** followed by the **ticket number**, example **#123456**.
 * Select your customerID from the dropdown menu *Customer*. 
 * It's also possible to add a general comment for the order in the *Comment on Ticket* field. 
 * Press the ***Save*** button.
@@ -78,4 +78,4 @@ Placing an order through the order portal is made in two steps: Creating an orde
 * Please check that the latest version of the orderform is being used. Compere to the version found [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11).
 * Make sure that the the options in dropdown menus are used when available.
 * Copying and pasting in the orderform can destroy underlying formats. Download a new orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11) and try to add the information again.
-* If nothing of the above solution works or can be applied please contact Clinical Genomics through Support System.
+* If nothing of the above solution works or can be applied please contact Clinical Genomics through [Support System](https://clinical-scilifelab.supportsystem.com/open.php).
