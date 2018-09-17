@@ -20,7 +20,7 @@ All samples present in the order form, will show up below the order section. Her
 
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
-        *Image 1*
+*Image 1*
 
 To connect the order to an existing ticket in SupportSystem, please name the order with # followed by the ticket number, example **#123456**. 
 
@@ -28,9 +28,9 @@ To submit the order, press the ***Submit order*** button. A summary of the order
 After confirmation the order will be sent to Clinical Genomics.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
-        *Image 2*
+*Image 2*
 
-To **add more samples** to this order, either add them one by one by using the button ***_Add sample_*** or import another orderform.
+To add more samples to this order, either add them one by one by using the button ***_Add sample_*** or import another orderform.
 
 Importing a **2nd orderform**
 If the samples are placed in 96-well plates it's important that the plates have identical ID's (plate names). If not, the orderportal will keep the samples in editing mode to allow you to edit this before the samples can be saved.
