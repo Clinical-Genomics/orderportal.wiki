@@ -29,7 +29,7 @@ If the summary seem correct, confirm it using the ***Are you sure?*** button, th
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
 
-To add more samples to this order, either add them one by one by using the button ***_Add sample_*** or import another orderform.
+To add more samples to this order, either add them one by one by using the button ***Add sample*** or import another orderform.
 
 Importing a **2nd orderform**
 If the samples are placed in 96-well plates it's important that the plates have identical ID's (plate names). If not, the orderportal will keep the samples in editing mode to allow you to edit this before the samples can be saved.
@@ -50,7 +50,7 @@ Placing an order through the order portal is made in two steps: Creating an orde
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_1.png)
 
 #### Add samples to the order
-Press the add sample button and fill in the information as prompted. The fields marked in red in screenshot below needs to be filled in. Save the sample when happy. 
+Press the ***Add sample*** button. and fill in the information as prompted. The fields marked in red in screenshot below needs to be filled in. Save the sample when happy. 
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_2.png)
 
