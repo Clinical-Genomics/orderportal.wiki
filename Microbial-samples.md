@@ -34,18 +34,11 @@ More guidance concerning how to fill in the order form can be found in the *Info
 
 * To submit the order, press the ***Submit order*** button. 
 * A summary of the order will come up, see image below, and needs a confirmation. 
-* If the summary seem correct, confirm it using the ***Are you sure?*** button, the order will then be sent to Clinical Genomics.
+* Check that the summary seem correct, number of samples etc, and confirm it using the ***Are you sure?*** button, the order will then be sent to Clinical Genomics.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
 
-To add more samples to this order, either add them one by one by using the button ***Add sample*** or import another orderform.
-
-Importing a **2nd orderform**
-If the samples are placed in 96-well plates it's important that the plates have **identical** ID's (plate names). If not, the orderportal will keep the samples in editing mode to allow you to edit this before the samples can be saved.
-The box for Well position will be red. See image below.
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_6.png)
-
+Samples can be added to this order after submitting the order. Either add them one by one by using the button ***Add sample*** or upload another orderform.
 
 ### Filling out the web form
 Placing an order through the order portal is made in two steps: Creating an order and Adding samples to the order. Both steps are described in detail below.
