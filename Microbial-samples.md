@@ -7,10 +7,13 @@ If a ticket concerning the new order already exist, see information in sections 
 An order can be submitted in two ways: using an Excel based *orderform* that can be uploaded or by adding samples, one at the time, in our web form at the *Orderportal*. Both ways are described below.
 
 ### Using an orderform
-The latest version of the orderform can be found [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). 
+Always use the latest version of the orderform, it can be found [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). 
 * Download the file named ***Orderform for microbial samples WGS*** available as an attachment when pressing the link.
 * Fill in information using all fields marked as *required* in the order form. 
-* If needed, use the non-required fields for extended information. 
+* If needed, use the non-required fields for extended information.
+> If submitting several samples (typically more than 88) several orderforms can be used, preferably one form for each plate. It's important that the different plates have unique plate names. If not, the orderportal will keep the samples in editing mode to allow you to edit this before the samples can be saved. The box for Well position will be red, indicating that two samples are placed in the same well. See image below.
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_6.png)
 
 More guidance concerning how to fill in the order form can be found in the *Information* tab included in the orderform.
 
@@ -32,10 +35,6 @@ More guidance concerning how to fill in the order form can be found in the *Info
 
 * Wanting to add more samples to the same order?
   * Add them one by one by using the button ***Add sample*** (se description below on how to).
-  * Importing a second orderform. If the samples are placed in more than one 96-well plate it's important that the different plates have unique plate names. If not, the orderportal will keep the samples in editing mode to allow you to edit this before the samples can be saved. The box for Well position will be red, indicating that two samples are placed in the same well. See image below.
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_6.png)
-
 
 * To submit the order, press the ***Submit order*** button. 
 * A summary of the order will come up, see image below, and needs a confirmation. 
