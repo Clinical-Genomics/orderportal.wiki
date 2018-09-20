@@ -30,10 +30,8 @@ More guidance concerning how to fill in the order form can be found in the *Info
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
 
-***Optional:***
-
 * Wanting to add more samples to the same order?
-  * Add them one by one by using the button ***Add sample*** (se description below on how to).
+  * Add them one by one by using the button ***Add sample*** (se description below (Filling out the web form) on how to).
 
 * To submit the order, press the ***Submit order*** button. 
 * A summary of the order will come up, see image below, and needs a confirmation. 
