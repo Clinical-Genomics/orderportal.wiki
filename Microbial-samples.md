@@ -38,10 +38,10 @@ More guidance concerning how to fill in the order form can be found in the *Info
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
 
-Samples can be added to this order after submitting the order. Either add them one by one by using the button ***Add sample*** or upload another orderform.
+* Samples can be added to this order after submitting the order. Either add them one by one by using the button ***Add sample*** or upload another orderform.
 
 ### Filling out the web form
-Placing an order through the order portal is made in two steps: Creating an order and Adding samples to the order. Both steps are described in detail below.
+Placing an order without uploading an orderform is made in two steps: Creating an order and Adding samples to the order. Both steps are described in detail below.
 
 #### Creating an order
 * Give the order a name and select ***Microbial WGS*** as *Type* in the dropdown menu. To connect the order to an existing ticket in Support System, please name the order with **#** followed by the **ticket number**, example **#123456**.
@@ -61,7 +61,7 @@ Placing an order through the order portal is made in two steps: Creating an orde
 * When all information concerning the specific sample is registered press the ***Save*** button. 
 * Keep on adding samples with the ***Add sample*** button.
 * When all samples are saved press the ***Submit order*** button. 
-* A summary of the order will come up, check if the summary seem correct.
+* A summary of the order will come up, check if the summary seem correct, number of samples etc.
 * When everything seem correct, send the order to Clinical Genomics by using the ***Are you sure?*** button.
 
 
@@ -70,7 +70,7 @@ Placing an order through the order portal is made in two steps: Creating an orde
 ### Troubleshooting
 
 #### Uploading the order form doesn't work.
-* Please check that the latest version of the orderform is being used. Compere to the version found [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11).
-* Make sure that the the options in dropdown menus are used when available.
+* Please check that the latest version of the orderform is used. Compare to the version found [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11).
+* Make sure that the options in dropdown menus are used when available.
 * Copying and pasting in the orderform can destroy underlying formats. Download a new orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11) and try to add the information again.
 * If nothing of the above solution works or can be applied please contact Clinical Genomics through [Support System](https://clinical-scilifelab.supportsystem.com/open.php).
