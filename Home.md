@@ -1,6 +1,6 @@
 # Clinical Genomics orderportal
 
-In order to use the orderportal you need to be a registered user. Please create a support ticket at [Support System](https://clinical-scilifelab.supportsystem.com/open.php) if you are not already registered. Write the e-mail you would like to place the order with in the e-mail. This e-mail also needs to be connected to a google account. That is done [here](https://accounts.google.com/SignUp?hl=en), press "Use my current email adress instead" and follow the instructions.
+In order to use the orderportal you need to be a registered user. Please create a support ticket at [Support System](https://clinical-scilifelab.supportsystem.com/open.php) if you are not already registered. Write the email you would like to use when placing the order in the ticket. This email also needs to be connected to a google account. That is done [here](https://accounts.google.com/SignUp?hl=en), press "Use my current email adress instead" and follow the instructions.
 
 The naming of the order has no restrictions, but if you start the order name with #<TICKET_NUMBER> (e.g. #123456) this will indicate that you do not want to open a new ticket in Support Systems.
 
