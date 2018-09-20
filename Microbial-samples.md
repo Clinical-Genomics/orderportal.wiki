@@ -32,9 +32,7 @@ More guidance concerning how to fill in the order form can be found in the *Info
 
 * Wanting to add more samples to the same order?
   * Add them one by one by using the button ***Add sample*** (se description below on how to).
-  * Importing a second orderform. If the samples are placed in 96-well plates it's important that the plates have specific plate names. 
-
-*If not, the orderportal will keep the samples in editing mode to allow you to edit this before the samples can be saved.The box for Well position will be red. See image below.*
+  * Importing a second orderform. If the samples are placed in more than one 96-well plate it's important that the different plates have unique plate names. If not, the orderportal will keep the samples in editing mode to allow you to edit this before the samples can be saved. The box for Well position will be red, indicating that two samples are placed in the same well. See image below.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_6.png)
 
