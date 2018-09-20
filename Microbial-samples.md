@@ -20,7 +20,7 @@ More guidance concerning how to fill in the order form can be found in the *Info
 * When the orderform is completed and saved, go to the [Orderportal](https://clinical.scilifelab.se/order).
 * Submit your orderform using the ***Upload orderform*** field. 
 * When submitting an orderform, the fields for *Type* and *Customer* will be filled automatically. 
-* Add a name for the order and press ***Save***.
+* Add a name for the order and press ***Save***. To connect the order to an existing ticket in Support System, please name the order with **#** followed by the **ticket number**, example **#123456**.
 
 * All samples present in the order form, will show up below the order section. Here it will be visualized if some fields in the order form is in-correct or missing. 
 * To correct the errors, make the changes directly in the Orderportal and press ***Save*** the changes. 
@@ -31,7 +31,6 @@ More guidance concerning how to fill in the order form can be found in the *Info
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
 
 ***Optional:***
-* To connect the order to an existing ticket in Support System, please name the order with **#** followed by the **ticket number**, example **#123456**. 
 
 * Wanting to add more samples to the same order?
   * Add them one by one by using the button ***Add sample*** (se description below on how to).
