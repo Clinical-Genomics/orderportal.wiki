@@ -38,8 +38,6 @@ More guidance concerning how to fill in the order form can be found in the *Info
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
 
-* Samples can be added to this order after submitting the order. Either add them one by one by using the button ***Add sample*** or upload another orderform.
-
 ### Filling out the web form
 Placing an order without uploading an orderform is made in two steps: Creating an order and Adding samples to the order. Both steps are described in detail below.
 
