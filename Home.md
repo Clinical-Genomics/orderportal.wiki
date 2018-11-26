@@ -6,7 +6,9 @@ In order to use the orderportal you need to be a registered user.
 The naming of the order has no restrictions, but if you start the order name with #<TICKET_NUMBER> (e.g. #123456) this will indicate that you do not want to open a new ticket in Support Systems.
 
 ## Placing an order for NEW samples
-* ### Sequencing and Scout delivery
+* ### Sequencing and Analysis
+
+Sequencing and analysis of **human samples only**.
 
 [[Sequencing and Scout delivery]]
 
