@@ -6,9 +6,11 @@ In order to use the orderportal you need to be a registered user.
 The naming of the order has no restrictions, but if you start the order name with #<TICKET_NUMBER> (e.g. #123456) this will indicate that you do not want to open a new ticket in Support Systems.
 
 ## Placing an order for NEW samples
-* ### Sequencing and Scout delivery
+* ### Sequencing and analysis
 
-[[Sequencing and Scout delivery]]
+Sequencing and analysis of **human samples only**
+
+[[Sequencing and analysis]]
 
 * ### Externally sequenced samples for Scout delivery
 If you want to order analysis of data sequenced outside of Clinical Genomics. The fastq files need to be provided before analysis can take place.
