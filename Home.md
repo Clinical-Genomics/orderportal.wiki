@@ -28,6 +28,10 @@ No library preparation will be done, ONLY sequencing.
 * ### Microbial samples
 [[Microbial samples]]
 
+* ### Metagenomic samples
+
+[[Metagenomic]]
+
 
 
 ## Placing an order for RE-RUNS of **own** samples (in case of changes)
