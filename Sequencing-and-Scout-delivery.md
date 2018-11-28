@@ -1,24 +1,24 @@
-### Sequencing and Scout analysis
+### Sequencing and analysis
 Order of library preparation, sequencing and Scout analysis of samples.
 
 #### Filling out the web form
-Select the **Sequencing and Scout analysis** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
+Select the **Sequencing + MIP analysis**, **Sequencing + BALSAMIC analysis**, or **Sequencing + MIP and BALSAMIC analysis** option in the **Type** dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_order.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_order2.png)
 
 Press the add family button and fill in the information as prompted. 
 If your **gene panel is missing** from the selectable list, **please contact us**.
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_fam.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_fam2.png)
 
 Add sample/samples to your family
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_sample.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_sample2.png)
 
 
 Please note that mother and father can't be chosen before these samples have been added to the family. As a mother only a female sample can be chosen and as father only a male sample can be chosen. 
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_mom_dad.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_mom_dad2.png)
 
 
 Add more families/samples or **SUBMIT** the order.
@@ -34,15 +34,15 @@ If information is missing in the orderform this must be filled in using the web 
 For example to add parents (or another family member) to an already sequenced sample. 
 **Important!** The existing family-id must be used. Type in your family-id in the family name field and select the family from **Existing families** dropdown.
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_fam.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_fam2.png)
 
 This adds the already existing sample to the order. Add the new samples to the family. Then **edit the mother/father fields for the index-patient** to create the pedigree-structure.
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/new_parents.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/new_parents2.png)
 
 #### Using an orderform
 If adding parents using an orderform, add the new samples in the orderform, **DO NOT** add any relation information in the orderform.
 Upload the orderform in the orderportal.
 Find the family in the order portal and select Add sample. Fill in the child name and select the sample from the **Existing samples** drop down menu. Edit the mother and father field and save the family.
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample2.png)
