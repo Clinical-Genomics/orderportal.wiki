@@ -10,7 +10,7 @@ Order of library preparation, sequencing and analysis of human samples.
    * **MIP analysis** (Sequencing/Existing data)
    * **MIP RNA analysis** (Sequencing/Existing data)
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_type.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_type_2.png)
 
 3. Select _Delivery_ from the dropdown list
 
