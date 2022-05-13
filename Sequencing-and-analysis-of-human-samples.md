@@ -10,9 +10,12 @@ Order of library preparation, sequencing and analysis of human samples.
    * **MIP analysis** (Sequencing/Existing data)
    * **MIP RNA analysis** (Sequencing/Existing data)
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_order2.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_type.png)
 
 3. Select _Delivery_ from the dropdown list
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_delivery.png)
+
 4. Select _Customer_ from the dropdown list
 5. Add an optional _Comment_ for the order
 6. Press _Save_
@@ -30,7 +33,7 @@ Order of library preparation, sequencing and analysis of human samples.
 ### Providing information about the sample/samples
 1. Press _Add sample_, next to the name of the case/family
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_sample2.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_genepanels.png)
 
 
 Please note that mother and father can't be chosen before these samples have been added to the family. As a mother only a female sample can be chosen and as father only a male sample can be chosen. 
