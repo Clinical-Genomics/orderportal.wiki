@@ -28,13 +28,12 @@ Order of library preparation, sequencing and analysis of human samples.
    * You can select one panel or several panels
    * If your gene panel is missing from the dropdown list, please contact us.
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_fam2.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_genepanels.png)
 
 ### Providing information about the sample/samples
 1. Press _Add sample_, next to the name of the case/family
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_genepanels.png)
-
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_mom_dad2.png)
 
 Please note that mother and father can't be chosen before these samples have been added to the family. As a mother only a female sample can be chosen and as father only a male sample can be chosen. 
 
