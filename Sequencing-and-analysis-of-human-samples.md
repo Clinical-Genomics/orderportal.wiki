@@ -30,24 +30,28 @@ Order of library preparation, sequencing and analysis of human samples.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_genepanels.png)
 
-### Providing information about the sample/samples
+### Providing information about the sample
 1. Press _Add sample_, next to the name of the case/family
-2. Fill in the required information
+2. Fill in the sample information
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_sample.png)
 
 3. Special considerations for the different analysis _Types_:
    * **Balsamic analysis** and **Balsamic and UMI analysis**
+      * _Elution buffer_ (choose from dropdown list)
+      * _Bait set_ (choose from dropdown list). If your bait set is missing from the dropdown list, please contact us.
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_balsamic.png)
+
    * **MIP analysis**
+      * _Mother_ and _Father_ can't be chosen before these samples have been added to the family. As a mother only a female sample can be chosen and as father only a male sample can be chosen. 
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_mom_dad2.png)
 
-Please note that mother and father can't be chosen before these samples have been added to the family. As a mother only a female sample can be chosen and as father only a male sample can be chosen. 
-
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_mom_dad2.png)
 
-
-Add more families/samples or **SUBMIT** the order.
+4. Add more _families/samples_ if needed
+5. Press _Preview and submit the order_
 
 ### Placing the order through an orderform
 [Orderforms](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Download and use the file named _Order form_.
