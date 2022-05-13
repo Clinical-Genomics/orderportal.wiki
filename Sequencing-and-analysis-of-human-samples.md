@@ -27,7 +27,8 @@ Order of library preparation, sequencing and analysis of human samples.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_fam2.png)
 
-Add sample/samples to your family
+### Providing information about the sample/samples
+1. Press _Add sample_, next to the name of the case/family
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_sample2.png)
 
