@@ -1,6 +1,6 @@
 Order of library preparation, sequencing and analysis of human samples.
 
-## Filling out the web form
+## Placing the order directly in the Order portal
 Select the **Sequencing + MIP analysis**, **Sequencing + BALSAMIC analysis**, or **Sequencing + MIP and BALSAMIC analysis** option in the **Type** dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_order2.png)
@@ -22,14 +22,14 @@ Please note that mother and father can't be chosen before these samples have bee
 
 Add more families/samples or **SUBMIT** the order.
 
-### Using an orderform
+### Placing the order through an orderform
 [Orderforms](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Download and use the file named _Order form_.
 
 Submit your orderform using the _upload orderform_ field. Information on how to fill in the orderform can be found in the information tab in the orderform.
 
 If information is missing in the orderform this must be filled in using the web form. Just correct the issued and save the sample/samples.
 
-## Adding new samples to an existing family
+## Placing an order for new samples to an existing family (directly in the Order portal)
 For example to add parents (or another family member) to an already sequenced sample. 
 **Important!** The existing family-id must be used. Type in your family-id in the family name field and select the family from **Existing families** dropdown.
 
@@ -39,7 +39,7 @@ This adds the already existing sample to the order. Add the new samples to the f
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/new_parents2.png)
 
-### Using an orderform
+### Placing the order through an orderform
 If adding parents using an orderform, add the new samples in the orderform, **DO NOT** add any relation information in the orderform.
 Upload the orderform in the orderportal.
 Find the family in the order portal and select Add sample. Fill in the child name and select the sample from the **Existing samples** drop down menu. Edit the mother and father field and save the family.
