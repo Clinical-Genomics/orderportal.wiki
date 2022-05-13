@@ -1,5 +1,7 @@
 Order of library preparation, sequencing and analysis of human samples.
 
+The order is placed either directly through the Orderportal, see instructions [here](seq_analysis.md#Placing the order directly in the Order portal) or through an orderform, see instructions here [here](seq_analysis.md#Placing the order through an orderform).
+
 ## Placing the order directly in the Order portal
 
 ### Providing general information about the order
