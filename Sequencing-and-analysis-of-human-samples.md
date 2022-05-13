@@ -32,6 +32,13 @@ Order of library preparation, sequencing and analysis of human samples.
 
 ### Providing information about the sample/samples
 1. Press _Add sample_, next to the name of the case/family
+2. Fill in the required information
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_sample.png)
+
+3. Special considerations for the different analysis _Types_:
+   * **Balsamic analysis** and **Balsamic and UMI analysis**
+   * **MIP analysis**
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_mom_dad2.png)
 
