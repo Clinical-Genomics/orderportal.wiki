@@ -21,7 +21,7 @@ Order of library preparation, sequencing and analysis of human samples.
 1. Press _Add family_ 
 2. _Name_ the case/family. **Note!** The case/family name needs to be unique from previous orders
 3. Select _Priority_ from the dropdown list (according to your contract or agreement)
-4. For "MIP analysis", select _Gene panels_ from the dropdown list. 
+4. For **MIP analysis**, select _Gene panels_ from the dropdown list. 
    * You can select one panel or several panels
    * If your gene panel is missing from the dropdown list, please contact us.
 
