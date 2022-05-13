@@ -2,26 +2,26 @@ Order of library preparation, sequencing and analysis of human samples.
 
 ## Placing the order directly in the Order portal
 
-1. Providing general information about the order
-   1.1. _Name_ the order. If you want to link the new order to an existing ticket in SupportSystem, name the order #[ticket id]
-   1.2. Select _Type_ of analysis from the dropdown list
-       * **Balsamic analysis** (Sequencing/Existing data)
-       * **Balsamic and UMI analysis** (Sequencing/Existing data)
-       * **MIP analysis** (Sequencing/Existing data)
-       * **MIP RNA analysis** (Sequencing/Existing data)
+### Providing general information about the order
+1. _Name_ the order. If you want to link the new order to an existing ticket in SupportSystem, name the order #[ticket id]
+2. Select _Type_ of analysis from the dropdown list
+   * **Balsamic analysis** (Sequencing/Existing data)
+   * **Balsamic and UMI analysis** (Sequencing/Existing data)
+   * **MIP analysis** (Sequencing/Existing data)
+   * **MIP RNA analysis** (Sequencing/Existing data)
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_order2.png)
 
-   1.3. Select _Delivery_ from the dropdown list
-   1.4. Select _Customer_ from the dropdown list
-   1.5. Add an optional _Comment_ for the order
-   1.6. Press _Save_
+3. Select _Delivery_ from the dropdown list
+4. Select _Customer_ from the dropdown list
+5. Add an optional _Comment_ for the order
+6. Press _Save_
 
-2. Providing information about the case/family
-   2.1 Press _Add family_ 
-   2.2 _Name_ the case/family. **Note!** The case/family name needs to be unique from previous orders
-   2.3 Select _Priority_ from the dropdown list (according to your contract or agreement)
-   2.3 For "MIP analysis", select _Gene panels_ from the dropdown list. You can select one panel or several panels. If your gene panel is missing from the dropdown list, please contact us.
+### Providing information about the case/family
+1. Press _Add family_ 
+2. _Name_ the case/family. **Note!** The case/family name needs to be unique from previous orders
+3. Select _Priority_ from the dropdown list (according to your contract or agreement)
+4. For "MIP analysis", select _Gene panels_ from the dropdown list. You can select one panel or several panels. If your gene panel is missing from the dropdown list, please contact us.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_fam2.png)
 
