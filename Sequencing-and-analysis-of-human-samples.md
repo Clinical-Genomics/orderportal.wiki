@@ -50,8 +50,6 @@ The order is placed either directly through the Orderportal, see instructions [h
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_mom_dad2.png)
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_mom_dad2.png)
-
 4. Add more _families/samples_ if needed
 5. Press _Preview and submit the order_
 
