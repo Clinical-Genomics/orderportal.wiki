@@ -10,7 +10,7 @@ The naming of the order has no restrictions, but if you start the order name wit
 
 Sequencing and analysis of **human samples only**.
 
-[[Sequencing and Scout delivery]]
+[Sequencing and analysis](https://github.com/Clinical-Genomics/orderportal/wiki/Sequencing-and-analysis-of-human-samples)
 
 * ### Externally sequenced samples for Scout delivery
 If you want to order analysis of data sequenced outside of Clinical Genomics. The fastq files need to be provided before analysis can take place.
