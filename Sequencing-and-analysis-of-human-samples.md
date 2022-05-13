@@ -1,9 +1,20 @@
 Order of library preparation, sequencing and analysis of human samples.
 
 ## Placing the order directly in the Order portal
-Select the **Sequencing + MIP analysis**, **Sequencing + BALSAMIC analysis**, or **Sequencing + MIP and BALSAMIC analysis** option in the **Type** dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
+1. Name your order. If you want to link the new order to an existing ticket in SupportSystem, name the order #[ticket id]
+2. Select "Type" of analysis from the dropdown menu
+   * Balsamic analysis (Sequencing/Existing data)
+   * Balsamic and UMI analysis (Sequencing/Existing data)
+   * MIP analysis (Sequencing/Existing data)
+   * MIP RNA analysis (Sequencing/Existing data)
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_order2.png)
+
+3. Select "Delivery"
+4. Select the customer
+5. Add an optional comment for the order
+6. Press the save button
+
 
 Press the add family button and fill in the information as prompted. 
 If your **gene panel is missing** from the selectable list, **please contact us**.
