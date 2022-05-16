@@ -64,12 +64,21 @@ The order is placed either directly through the Orderportal, see instructions [h
 4. Press _Preview and submit the order_.
 
 ## Placing an order for new samples to an existing family (directly in the Order portal)
-For example to add parents (or another family member) to an already sequenced sample. 
-**Important!** The existing family-id must be used. Type in your family-id in the family name field and select the family from **Existing families** dropdown.
+This section is used for example to add parents (or another family member) to an already sequenced sample or to place an order for several tumors to be connected to the same germeline sample.
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_fam2.png)
-
-This adds the already existing sample to the order. Add the new samples to the family. Then **edit the mother/father fields for the index-patient** to create the pedigree-structure.
+1. Start by fill in the general information for the order (see above for more instructions).
+2. Press _Add family_ 
+3. _Name_ the case/family with a new, unique name. **Note!** The name _cannot_ be identical to previous orders!
+4. To add the previous samples of the case
+   * Press _Add sample_ 
+   * Start typing the Sample Name of a previous sample in the case. 
+   * When the sample appears in a dropdown list called "**Existing samples**", select the correct sample. Now all fileds should be marked grey for the sample. Press _Save_.
+   * Perform the previous step for additional samples of the old case.
+5. To add a new sample to the case:
+   * Press _Add sample_ 
+   * Fill in all sample information required
+6. If needed, update the relations within the case e.g. mother, father
+7. Press _Preview and submit the order_.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/new_parents2.png)
 
