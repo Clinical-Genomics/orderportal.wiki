@@ -64,7 +64,9 @@ The order is placed either directly through the Orderportal, see instructions [h
 4. Press _Preview and submit the order_.
 
 ## Placing an order for new samples to an existing family (directly in the Order portal)
-This section is used for example to add parents (or another family member) to an already sequenced sample or to place an order for several tumors to be connected to the same germeline sample.
+This section is used for example to add parents (or another family member) to an already sequenced sample or to place an order for several tumors to be connected to the same germline sample.
+
+If placing an order for several tumors to be analyzed with the same germline sample, start to place a regular order for one tumor + the germline sample, see instructions above. Then place an additional order for a new tumor sample but through using the gremlin sample as an already existing sample. Follow instructions below.
 
 1. Start by fill in the general information for the order (see above for more instructions).
 2. Press _Add family_ 
