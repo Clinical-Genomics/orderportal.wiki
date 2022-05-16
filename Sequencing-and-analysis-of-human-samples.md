@@ -42,6 +42,7 @@ The order is placed either directly through the Orderportal, see instructions [h
    * **Balsamic analysis** and **Balsamic and UMI analysis**
       * _Elution buffer_ (choose from dropdown list)
       * _Bait set_ (choose from dropdown list). If your bait set is missing from the dropdown list, please contact us.
+      * A case an only contain one tumor sample and one germline sample or only one tumor sample. If there are several tumors to be analyzed with one common germline sample, the order needs to be divided into two different orders, see more details [here].
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_balsamic.png)
 
