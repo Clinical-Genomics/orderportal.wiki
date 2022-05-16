@@ -73,6 +73,9 @@ This section is used for example to add parents (or another family member) to an
    * Press _Add sample_ 
    * Start typing the Sample Name of a previous sample in the case. 
    * When the sample appears in a dropdown list called "**Existing samples**", select the correct sample. Now all fileds should be marked grey for the sample. Press _Save_.
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample2.png)
+
    * Perform the previous step for additional samples of the old case.
 5. To add a new sample to the case:
    * Press _Add sample_ 
@@ -91,8 +94,10 @@ This section is used for example to add parents (or another family member) to an
    * Press _Add sample_
    * Start typing the _Sample Name_ of a previous sample in the case. 
    * When the sample appears in a dropdown list called "**Existing samples**", select the correct sample. Now all fileds should be marked grey for the sample. 
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample2.png)
+
    * Press _Save_.
 5. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father.
 6. Press _Preview and submit the order_.
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample2.png)
