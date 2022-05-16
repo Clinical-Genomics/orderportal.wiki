@@ -42,7 +42,7 @@ The order is placed either directly through the Orderportal, see instructions [h
    * **Balsamic analysis** and **Balsamic and UMI analysis**
       * _Elution buffer_ (choose from dropdown list)
       * _Bait set_ (choose from dropdown list). If your bait set is missing from the dropdown list, please contact us.
-      * A case an only contain one tumor sample and one germline sample or only one tumor sample. If there are several tumors to be analyzed with one common germline sample, the order needs to be divided into two different orders, see more details [here].
+      * A case an only contain **one tumor** sample and **one germline** sample or only one tumor sample. If there are several tumors to be analyzed with one common germline sample, the order needs to be divided into two different orders, see more details [here].
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_balsamic.png)
 
@@ -55,11 +55,13 @@ The order is placed either directly through the Orderportal, see instructions [h
 5. Press _Preview and submit the order_
 
 ### Placing the order through an orderform
-[Orderforms](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Download and use the file named _Order form_.
-
-Submit your orderform using the _upload orderform_ field. Information on how to fill in the orderform can be found in the information tab in the orderform.
-
-If information is missing in the orderform this must be filled in using the web form. Just correct the issued and save the sample/samples.
+1. Download the orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=4).
+2. Fill in the orderform according to instructions in the "information" tab in the orderform.
+3. Submit your orderform in the Order portal using the _upload orderform_ field. 
+4. Check in the Order portal that all information is correct i.e. there are no red markings for any of the samples. 
+   * For single corrections the easiest way to correct it is directly in the Order portal. 
+   * If there is a systematic error for several samples, edit the change in the orderform and upload it again.
+4. Press _Preview and submit the order_.
 
 ## Placing an order for new samples to an existing family (directly in the Order portal)
 For example to add parents (or another family member) to an already sequenced sample. 
