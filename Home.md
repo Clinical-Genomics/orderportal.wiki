@@ -36,7 +36,7 @@ No library preparation will be done, ONLY sequencing.
 
 * ### SARS-CoV-2 samples
 
-[[SARS-CoV-2 samples]]
+[[SARS CoV2 samples]]
 
 
 ## Placing an order for RE-RUNS of **own** samples (in case of changes)
