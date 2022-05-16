@@ -77,14 +77,22 @@ This section is used for example to add parents (or another family member) to an
 5. To add a new sample to the case:
    * Press _Add sample_ 
    * Fill in all sample information required
-6. If needed, update the relations within the case e.g. mother, father
-7. Press _Preview and submit the order_.
+6. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/new_parents2.png)
 
+7. Press _Preview and submit the order_.
+
 ### Placing the order through an orderform
-If adding parents using an orderform, add the new samples in the orderform, **DO NOT** add any relation information in the orderform.
-Upload the orderform in the orderportal.
-Find the family in the order portal and select Add sample. Fill in the child name and select the sample from the **Existing samples** drop down menu. Edit the mother and father field and save the family.
+1. Add the new samples in the orderform, see more information above where to download and upload the form. 
+2. _Name_ the case/family with a new, unique name. **Note!** The name _cannot_ be identical to previous orders!
+3. If the order is for **MIP analysis**, do not add any relations (e.g. mother and father) in the orderform.
+4. In the Order portal, find previous samples of the case:
+   * Press _Add sample_
+   * Start typing the _Sample Name_ of a previous sample in the case. 
+   * When the sample appears in a dropdown list called "**Existing samples**", select the correct sample. Now all fileds should be marked grey for the sample. 
+   * Press _Save_.
+5. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father.
+6. Press _Preview and submit the order_.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample2.png)
