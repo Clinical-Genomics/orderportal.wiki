@@ -32,7 +32,7 @@ No library preparation will be done, ONLY sequencing.
 
 * ### Metagenomic samples
 
-[[Metagenomic]]
+[[Metagenomic samples]]
 
 
 
