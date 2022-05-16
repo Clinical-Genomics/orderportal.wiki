@@ -1,4 +1,4 @@
-Description of the ordering of library preparation, sequencing and analysis of human samples.
+Description of the ordering procedure for library preparation, sequencing and analysis of human samples.
 
 The order is placed either directly through the Orderportal, see instructions [here] or through an orderform, see instructions here [here].
 
