@@ -1,6 +1,6 @@
 Description of the ordering procedure for library preparation, sequencing and analysis of human samples.
 
-The order is placed either directly through the Orderportal, see instructions [here](###Providing-general-information-about-the-order) or through an orderform, see instructions here(###Placing-the-order-through-an-orderform). 
+The order is placed either directly through the Orderportal, see instructions [here](###Providing-general-information-about-the-order) or through an orderform, see instructions [here](###Placing-the-order-through-an-orderform). 
 
 ## Placing the order directly in the Order portal
 
