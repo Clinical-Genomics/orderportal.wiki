@@ -90,9 +90,10 @@ If placing an order for several tumors to be analyzed with the same germline sam
 
 ### Placing the order through an orderform for new samples to an existing family
 1. Add the new samples in the orderform, see more information above where to download and upload the form. 
-2. _Name_ the case/family with a new, unique name. **Note!** The name _cannot_ be identical to previous orders!
-3. If the order is for **MIP analysis**, do not add any relations (e.g. mother and father) in the orderform. It will be added in a later step.
-4. In the Order portal, find previous samples of the case:
+   * Create a new, unique _Case ID_. **Note!** The ID _cannot_ be identical to previous orders!
+   * If the order is for **MIP analysis**, do not add any relations (e.g. mother and father) in the orderform. It will be added in a later step.
+4. Upload the orderform in the Order portal 
+5. Edit the order in the Order portal, through finding the previous samples of the case:
    * Press _Add sample_
    * Start typing the _Sample Name_ of a previous sample in the case. 
    * When the sample appears in a dropdown list called "**Existing samples**", select the correct sample. Now all fileds should be marked grey for the sample. 
