@@ -88,7 +88,7 @@ If placing an order for several tumors to be analyzed with the same germline sam
 
 7. Press _Preview and submit the order_.
 
-### Placing the order through an orderform for new samples to an existing family
+## Placing the order through an orderform for new samples to an existing family
 1. Add the new samples in the orderform, see more information above where to download and upload the form. 
    * Create a new, unique _Case ID_. **Note!** The ID _cannot_ be identical to previous orders!
    * If the order is for **MIP analysis**, do not add any relations (e.g. mother and father) in the orderform. It will be added in a later step.
