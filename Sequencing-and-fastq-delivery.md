@@ -10,7 +10,7 @@ The order is placed either directly through the Orderportal, see instructions [h
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_fastq_type.png)
 
-3. In _Delivery_, select "Fastq files with quality report" from the dropdown list
+3. In _Delivery_, select **Fastq files with quality report** from the dropdown list
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_fastq_delivery.png)
 
@@ -22,7 +22,7 @@ The order is placed either directly through the Orderportal, see instructions [h
 1. Press _Add sample_, next to the name of the case/family
 2. Fill in the sample information
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_sample.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/fastq1.png)
 
 3. Add more _samples_ if needed
 4. Press _Preview and submit the order_
@@ -35,21 +35,3 @@ The order is placed either directly through the Orderportal, see instructions [h
    * For single corrections the easiest way to correct it is directly in the Order portal. 
    * If there is a systematic error for several samples, edit the change in the orderform and upload it again.
 4. Press _Preview and submit the order_.
-
-
---------------
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/fastq.png)
-
-Press the add sample button and fill in the information as prompted. The fields marked in red in screenshot below needs to be filled in. For **tumour sample** please remember to change "Is sample from a tumour"? Save the sample when happy. 
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/fastq1.png)
-
-Add more samples or submit the order.
-
-#### Using an orderform
-[Orderforms](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). Download and use the file named _Order form_.
-
-Submit your orderform using the _upload orderform_ field. Information on how to fill in the orderform can be found in the information tab in the orderform.
-
-If information is missing in the orderform this must be filled in using the web form. Just correct the issued and save the sample/samples.
