@@ -63,7 +63,7 @@ The order is placed either directly through the Orderportal, see instructions [h
    * If there is a systematic error for several samples, edit the change in the orderform and upload it again.
 4. Press _Preview and submit the order_.
 
-## Placing an order for new samples to an existing family (directly in the Order portal)
+## Placing an order for new samples to an existing case (directly in the Order portal)
 This section is used for example to add parents (or another family member) to an already sequenced sample or to place an order for several tumors to be connected to the same germline sample.
 
 If placing an order for several tumors to be analyzed with the same germline sample, start to place a regular order for one tumor + the germline sample, see instructions above. Then place an additional order for a new tumor sample using the germline sample as an already existing sample. Follow instructions below.
@@ -88,7 +88,7 @@ If placing an order for several tumors to be analyzed with the same germline sam
 
 7. Press _Preview and submit the order_.
 
-## Placing the order through an orderform for new samples to an existing family
+## Placing the order for new samples to an existing case (through an orderform)
 1. Add the new samples in the orderform, see more information above where to download and upload the form. 
    * Create a new, unique _Case ID_. **Note!** The ID _cannot_ be identical to previous orders!
    * If the order is for **MIP analysis**, do not add any relations (e.g. mother and father) in the orderform. It will be added in a later step.
