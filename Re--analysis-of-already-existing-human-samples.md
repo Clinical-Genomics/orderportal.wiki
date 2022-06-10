@@ -39,9 +39,7 @@ The order for a re-analysis is placed either directly through the Order portal o
    * You can select one panel or several panels
    * If your gene panel is missing from the dropdown list, please contact us.
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_genepanels.png)
-
-### Providing information about the sample
+### Adding samples to the case
 1. Press _Add sample_, next to the name of the case/family
 2. To add an existing sample to the case:
    * Start typing the Sample Name of a previous sample in the case. 
