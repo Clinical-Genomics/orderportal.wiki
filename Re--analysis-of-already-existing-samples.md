@@ -15,3 +15,6 @@ Type in the sample name in the samplefield and select **Existing samples** from 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample.png)
 
 Add more families/samples or **SUBMIT** the order.
+
+## New family ID
+If a case (family) shall be analyzed using a new family-id but contains samples that already exists at Clinical Genomics. For example if a clinic wants to rename the family for another analysis and still keep the old analysis in Scout. Samples can also be added to this family.
