@@ -22,7 +22,7 @@ The order is placed either directly through the Orderportal, see instructions [h
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_2.png)
 
 4. Special considerations:
-   *
+   * **Reference genome**: Use accession number from NCBI. If unsure about the species, select a reference genome after your best guess. If the species doesn't exist in NCBI, select a close reference.
 5. Add more _samples_ if needed
 6. Press _Preview and submit the order_
 
