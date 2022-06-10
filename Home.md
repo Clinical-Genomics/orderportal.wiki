@@ -1,4 +1,8 @@
 # Clinical Genomics orderportal
+* See instructions below for how to place an order
+* Click here to reach the [Order portal](https://clinical.scilifelab.se) directly 
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_orderportal.png)
 
 To use the orderportal you need to be a **registered user**. If you are not a user yet, follow the steps below:
 1. Create a ticket in [Support System](https://clinical-scilifelab.supportsystem.com/open.php)
