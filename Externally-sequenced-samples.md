@@ -35,6 +35,10 @@ The order is placed either directly through the Orderportal, see instructions [h
 ### Providing information about the sample
 1. Press _Add sample_, next to the name of the case/family
 2. Fill in the sample information
+3. For _Application_ select one of the following options:
+   * **WGXCUSR000** (for externally sequenced WGS samples)
+   * **EXXCUSR000** (for externally sequenced Exome samples)
+   * **RNXCUSR000** (for externally sequenced RNA samples)
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_sample.png)
 
@@ -103,23 +107,3 @@ If placing an order for several tumors to be analyzed with the same germline sam
    * Press _Save_.
 5. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father.
 6. Press _Preview and submit the order_.
-
-------------
-
-### Externally sequenced samples
-Only analysis of samples sequenced outside Clinical Genomics. 
-NOTE! The files must be transferred to CG
-
-#### Filling out the web form
-
-
-Press the add family button and fill in the information as prompted. 
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/fastq2.png)
-
-Add sample/samples to this family.
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/external_sample.png)
-
-Add more families/samples or **SUBMIT** the order.
-
