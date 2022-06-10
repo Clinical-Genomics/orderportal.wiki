@@ -16,7 +16,7 @@ The order is placed either directly through the Orderportal, see instructions [h
 6. Press _Save_
 
 ### Providing information about the sample
-1. Press _Add sample_, next to the name of the case/family
+1. Press _Add sample_
 2. Fill in the sample information
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_2.png)
