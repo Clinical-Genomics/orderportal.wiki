@@ -1,26 +1,17 @@
 # Clinical Genomics orderportal
 
-In order to use the orderportal you need to be a registered user. 
-> Please create a support ticket at [Support System](https://clinical-scilifelab.supportsystem.com/open.php) if you are not already registered. Write the email you would like to use when placing the order in the ticket. Your email also needs to be connected to a google account. That is done [here](https://accounts.google.com/SignUp?hl=en), press "Use my current email adress instead" and follow the instructions.
+In order to use the orderportal you need to be a **registered user**. If you are not a user yet, follow the steps below:
+1. Create a ticket in [Support System](https://clinical-scilifelab.supportsystem.com/open.php)
+2. State the email address you would like to use when placing the order. Your email also needs to be connected to Google, which is done [here](https://accounts.google.com/SignUp?hl=en). Select "Use my current email adress instead" and follow the instructions.
 
-The naming of the order has no restrictions, but if you start the order name with #<TICKET_NUMBER> (e.g. #123456) this will indicate that you do not want to open a new ticket in Support Systems.
+## Instructions for placing an order for NEW samples
+* ### [Sequencing and analysis of human samples](https://github.com/Clinical-Genomics/orderportal/wiki/Sequencing-and-analysis-of-human-samples)
 
-## Placing an order for NEW samples
-* ### Sequencing and Analysis
-
-Sequencing and analysis of **human samples only**.
-
-[Sequencing and analysis](https://github.com/Clinical-Genomics/orderportal/wiki/Sequencing-and-analysis-of-human-samples)
-
-* ### Externally sequenced samples for analysis
+* ### [[Externally sequenced samples]] for analysis
 If you want to order analysis of data sequenced outside of Clinical Genomics. The fastq files need to be provided before analysis can take place.
 
-[[Externally sequenced samples]]
-
-* ### Sequencing and fastq delivery
-Only library preparation and sequencing will be done, NO analysis. 
-
-[[Sequencing and fastq delivery]]
+* ### [[Sequencing and fastq delivery]]
+Library preparation and sequencing will be performed, NO analysis. 
 
 * ### Ready-made libraries (RML)
 No library preparation will be done, ONLY sequencing. 
