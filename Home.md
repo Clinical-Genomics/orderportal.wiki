@@ -24,7 +24,7 @@ To use the orderportal you need to be a **registered user**. If you are not a us
 * **[SARS-CoV-2 samples for sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/SARS-CoV2-samples)**
 
 ## Instructions for placing an order for EXISTING samples
-* ** [Re-analysis of already existing samples](https://github.com/Clinical-Genomics/orderportal/wiki/Re--analysis-of-already-existing-samples)**
+* **[Re-analysis of already existing samples](https://github.com/Clinical-Genomics/orderportal/wiki/Re--analysis-of-already-existing-samples)**
 
 ## Placing the order through an order form 
 * For download, click [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). 
