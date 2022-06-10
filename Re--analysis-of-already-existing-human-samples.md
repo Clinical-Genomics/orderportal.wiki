@@ -85,23 +85,3 @@ The order is placed either directly through the Order portal or through an order
    * Press _Save_.
 5. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father.
 6. Press _Preview and submit the order_.
-
-
--------------
-
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_order.png)
-
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_fam.png)
-
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample.png)
-
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/rerun1.png)
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/rerun2.png)
-
-
-
