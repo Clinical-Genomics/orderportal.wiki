@@ -21,8 +21,10 @@ The order is placed either directly through the Orderportal, see instructions [h
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_2.png)
 
-4. Add more _samples_ if needed
-5. Press _Preview and submit the order_
+4. Special considerations:
+   *
+5. Add more _samples_ if needed
+6. Press _Preview and submit the order_
 
 ## Placing the order through an orderform
 1. Download the orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=9).
@@ -32,21 +34,3 @@ The order is placed either directly through the Orderportal, see instructions [h
    * For single corrections the easiest way to correct it is directly in the Order portal. 
    * If there is a systematic error for several samples, edit the change in the orderform and upload it again.
 4. Press _Preview and submit the order_.
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_6.png)
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_3.png)
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_5.png)
-
-
-------------------
-
-
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_1.png)
-
-
-
-
-
