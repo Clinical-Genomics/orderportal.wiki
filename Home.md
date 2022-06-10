@@ -1,4 +1,4 @@
-# Clinical Genomics orderportal
+# Clinical Genomics Order portal
 * See instructions below for how to place an order
 * Click here to reach the [Order portal](https://clinical.scilifelab.se) directly 
 
