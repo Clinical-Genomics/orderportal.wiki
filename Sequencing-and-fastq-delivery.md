@@ -8,22 +8,15 @@ The order is placed either directly through the Orderportal, see instructions [h
 1. _Name_ the order. If you want to link the new order to an existing ticket in SupportSystem, name the order #[ticket id]
 2. In _Type_ of analysis, select **Sequencing of clinical samples** from the dropdown list
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_type_2.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_fastq_type.png)
 
 3. In _Delivery_, select "Fastq files with quality report" from the dropdown list
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_delivery.png)
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_fastq_delivery.png)
 
 4. Select _Customer_ from the dropdown list
 5. Add an optional _Comment_ for the order
 6. Press _Save_
-
-### Providing information about the case/family
-1. Press _Add family_ 
-2. _Name_ the case/family. **Note!** The case/family name needs to be unique from previous orders
-3. Select _Priority_ from the dropdown list (according to your contract or agreement)
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_genepanels.png)
 
 ### Providing information about the sample
 1. Press _Add sample_, next to the name of the case/family
@@ -31,11 +24,7 @@ The order is placed either directly through the Orderportal, see instructions [h
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_sample.png)
 
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_balsamic.png)
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/scout_mom_dad2.png)
-
-3. Add more _families/samples_ if needed
+3. Add more _samples_ if needed
 4. Press _Preview and submit the order_
 
 ## Placing the order through an orderform
