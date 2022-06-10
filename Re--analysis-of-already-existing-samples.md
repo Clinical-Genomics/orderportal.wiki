@@ -1,4 +1,14 @@
-To be added
+## Placing an order for RE-RUNS of **own** samples (in case of changes)
+If a case (from your own institute) should be re-analysed with any type of changes, the re-run should be ordered through the orderportal. The samples(s) should be found in the orderportal as "already existing samples". If the samples is not found as already existing samples, the order will be added as a new physical sample(s) which will be expected to be sent to us. 
+
+Re-run requests with a new gene panel can also be done by orderportal. The existing case (from your own institute) can be found in orderportal and the gene panel can be changed.
+
+## Placing an order for RE-RUNS of samples from **other** institutes
+
+If a case from another institute should be re-analyzed, the re-run should be requested through scout or by opening a new ticket in support system in most cases. The request **should not** be done through orderportal.
+
+### RE-RUNS of samples from other institutes in the same customer group
+If your institute is part of a collaboration with one or more other institutes you ask Clinical Genomics to be a part of a **customer group**. If you belong to the same customer group it is possible to find and select families and samples from the other institutes in the orderportal. You can combine your own and others samples in the same family as you wish, or you can create a new family with other institute samples. To be able to select the samples you need to know the sample or family name used in the original order. Type that in the family name or sample name boxes to be able to select the family/sample. Please note that you can only select externally sequenced samples if you select the order type "Scout analysis of external samples".
 
 ## New family
 Select the **Sequencing and Scout analysis** option in the dropdown menu. Fill in a name for the order, select the correct customer and add an optional comment for the order. Press the save button.
