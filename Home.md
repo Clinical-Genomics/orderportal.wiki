@@ -6,26 +6,26 @@ To use the orderportal you need to be a **registered user**. If you are not a us
 
 ## Instructions for placing an order for NEW samples
 
-* ### [Sequencing and analysis of human samples](https://github.com/Clinical-Genomics/orderportal/wiki/Sequencing-and-analysis-of-human-samples)
+* **[Sequencing and analysis of human samples](https://github.com/Clinical-Genomics/orderportal/wiki/Sequencing-and-analysis-of-human-samples)**
 
-* ### [Externally sequenced samples for analysis](https://github.com/Clinical-Genomics/orderportal/wiki/Externally-sequenced-samples)
+* **[Externally sequenced samples for analysis](https://github.com/Clinical-Genomics/orderportal/wiki/Externally-sequenced-samples)**
    * Order for analysis of samples sequenced outside of Clinical Genomics. The fastq files need to be provided before analysis can take place.
 
-* ### [[Sequencing and fastq delivery]]
+* **[[Sequencing and fastq delivery]]**
    * Library preparation and sequencing will be performed, NO analysis. 
 
-* ### [Ready-made libraries (RML) sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/Ready-made-libraries)
+* **[Ready-made libraries (RML) sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/Ready-made-libraries)**
    * Only sequencing will be performed, no library preparation and no analysis. 
 
-* ### [Microbial samples for whole genome sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/Microbial-samples)
+* **[Microbial samples for whole genome sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/Microbial-samples)**
 
-* ### [Metagenomic samples for whole genome sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/Metagenomic-samples)
+* **[Metagenomic samples for whole genome sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/Metagenomic-samples)**
 
-* ### [SARS-CoV-2 samples for sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/SARS-CoV2-samples)
+* **[SARS-CoV-2 samples for sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/SARS-CoV2-samples)**
 
 ## Instructions for placing an order for EXISTING samples
-* ### [Re-analysis of already existing samples](https://github.com/Clinical-Genomics/orderportal/wiki/Re--analysis-of-already-existing-samples)
+* ** [Re-analysis of already existing samples](https://github.com/Clinical-Genomics/orderportal/wiki/Re--analysis-of-already-existing-samples)**
 
-## Downloading a order form 
-* Instructions for using an order form is found for each type of order above
+## Placing the order through an order form 
 * For download, click [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?cid=11). 
+* Follow the instructions above for the preferred type of order
