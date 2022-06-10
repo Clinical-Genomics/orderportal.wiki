@@ -7,9 +7,6 @@ The order is placed either directly through the Orderportal, see instructions [h
 ### Providing general information about the order
 1. _Name_ the order. If you want to link the new order to an existing ticket in SupportSystem, name the order #[ticket id]
 2. Select **Microbial WGS** as _Type_ of analysis from the dropdown list
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/microbial_order_1.png)
-
 3. Select _Delivery_ from the dropdown list
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_micro_delivery.png)
