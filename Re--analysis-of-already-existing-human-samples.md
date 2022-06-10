@@ -47,16 +47,16 @@ The order for a re-analysis is placed either directly through the Order portal o
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample2.png)
 
-   * Perform the previous step for additional existing samples.
+3. Perform the previous step for additional existing samples.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_sample.png)
 
-3. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father
+4. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/new_parents2.png)
 
-4. Add more _families_ if needed
-5. Press _Preview and submit the order_
+5. Add more _families_ if needed
+6. Press _Preview and submit the order_
 
 ## Placing the order for existing samples (through an orderform)
 1. Download the orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=4).
