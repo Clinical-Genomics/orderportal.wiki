@@ -1,24 +1,15 @@
-Description of the ordering procedure for new analysis of already analyzed human samples. 
+Description of the ordering procedure for:
+- New analysis of already analyzed human samples
+- New analysis of a case due to changes in the case structure e.g. additional samples to a case
+- New analysis of a case due to updated or new Gene list in MIP 
 
-A re-analysis/re-run can be ordered for several reasons:
-- Adding new samples to an existing case
-This section is used for example to add parents (or another family member) to an already sequenced sample or to place an order for several tumors to be connected to the same germline sample.
+If placing an order for **several tumors to be analyzed with the same germline sample**, start to place a regular order for one tumor + the germline sample, see instructions above. Then place an additional order for a new tumor sample using the germline sample as an already existing sample. Follow instructions below.
 
-- To order a new analysis of an already analyzed family, with an update of the genelist (or gene panel)
-- Changed family structure (e.g additional samples in a case)
+**Re-analysis only possible of cases from the same customer number (institute).** If the re-analysis is for samples from another customer number/institute the existing samples won't be visible in the Order portal to be ordered. Instead the request should go through opening a new ticket in Support System or as a request through Scout.
 
-If placing an order for several tumors to be analyzed with the same germline sample, start to place a regular order for one tumor + the germline sample, see instructions above. Then place an additional order for a new tumor sample using the germline sample as an already existing sample. Follow instructions below.
+**Re-analysis is possible if different customer are part of the same "Customer group"**. Contact Clinical Genomics through Support System to coordinate the creation of a possible "Customer group". If belonging to the same customer group, it's possible to find and select samples from the other institutes in the  Order portal. You can combine your own and others samples in the same family as you wish, or you can create a new family with other institute samples. To be able to select the samples you need to know the sample name used in the original order.
 
-A re-analysis of **own** samples (in case of changes)
-
-Re-analysis of samples from **other** institutes: The request should not go through the orderportal but instead by opening a new ticket in support system or sometimes as a request through Scout.
-
-Customer group: If your institute is part of a collaboration with one or more other institutes you ask Clinical Genomics to be a part of a **customer group**. If you belong to the same customer group it is possible to find and select families and samples from the other institutes in the orderportal. You can combine your own and others samples in the same family as you wish, or you can create a new family with other institute samples. To be able to select the samples you need to know the sample or family name used in the original order. Type that in the family name or sample name boxes to be able to select the family/sample. Please note that you can only select externally sequenced samples if you select the order type "Scout analysis of external samples".
-
-- 
-
-
-The order is placed either directly through the Order portal or through an orderform.
+The order for a re-analysis is placed either directly through the Order portal or through an orderform.
 
 ## Placing the order directly in the Order portal
 
