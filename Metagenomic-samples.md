@@ -21,7 +21,7 @@ The order is placed either directly through the Order portal, see instructions [
 5. Press _Preview and submit the order_
 
 ## Placing the order through an orderform
-1. Download the orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=9).
+1. Download the orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=16).
 2. Fill in the orderform according to instructions in the "information" tab in the orderform.
 3. Submit your orderform in the Order portal using the _upload orderform_ field. 
 4. Check in the Order portal that all information is correct i.e. there are no red markings for any of the samples. 
