@@ -1,6 +1,6 @@
 Description of the ordering procedure for sequencing of sample libraries prepared outside of Clinical Genomics. 
 
-The order is placed either directly through the Orderportal or through an order form, see instructions below. 
+<a name="placing_order_order_portal"></a>
 
 ## Placing the order directly in the Order portal
 
