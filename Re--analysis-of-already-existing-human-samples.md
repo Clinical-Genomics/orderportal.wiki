@@ -14,6 +14,7 @@ There are 2 ways of placing the order:
 * **Directly through the Order portal**, see instructions [here](#placing_order_order_portal) 
 * **Through an order form**, see instructions [here](#placing_order_order_form)
 
+<a name="placing_order_order_portal"></a>
 ## Placing the order directly in the Order portal
 
 ### Providing general information about the order
@@ -61,12 +62,13 @@ There are 2 ways of placing the order:
 5. Add more _families_ if needed
 6. Press _Preview and submit the order_
 
-## Placing the order for existing samples (through an orderform)
-1. Download the orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=4).
-2. Add the new samples in the orderform, see more information above where to download and upload the form. 
+<a name="placing_order_order_form"></a>
+## Placing the order for existing samples (through an order form)
+1. Download the order form [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=4).
+2. Add the new samples in the order form, see more information above where to download and upload the form. 
    * Create a new, unique _Case ID_. **Note!** The ID _cannot_ be identical to previous orders!
    * If the order is for **MIP analysis**, do not add any relations (e.g. mother and father) in the orderform. It will be added in a later step.
-3. Submit your orderform in the Order portal using the _upload orderform_ field. 
+3. Submit your order form in the Order portal using the _upload order form_ field. 
 4. Edit the order in the Order portal, through finding the previous samples of the case:
    * Press _Add sample_
    * Start typing the _Sample Name_ of a previous sample in the case. 
