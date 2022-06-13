@@ -1,6 +1,6 @@
 Description of the ordering procedure for SARS-CoV-2 samples for sequencing with raw data delivery.
 
-The order is placed either directly through the Orderportal or through an orderform, see instructions below.
+The order is placed either directly through the Orderportal or through an orderform, see both instructions below.
 
 ## Placing the order directly in the Order portal
 
