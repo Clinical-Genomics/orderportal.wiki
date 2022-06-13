@@ -8,9 +8,9 @@ If placing an order for **several tumors to be analyzed with the same germline s
 
 Note that re-analysis is only possible of **samples from the same customer number**. If the re-analysis is for samples from another customer number the existing samples won't be visible in the Order portal to be selected. Those requests should instead go through [Support System](https://clinical-scilifelab.supportsystem.com/open.php) or as a request through [Scout](https://scout.scilifelab.se). The re-analysis is possible if the two customer numbers are part of the same **Customer group**. Contact Clinical Genomics through Support System to coordinate the creation of a Customer group.
 
-There are 2 ways of placing the order:
-* **Directly through the Order portal**, see instructions [here](#placing_order_order_portal) 
-* **Through an order form**, see instructions [here](#placing_order_order_form)
+**There are 2 ways of placing the order:**
+* Directly through the Order portal, see instructions [here](#placing_order_order_portal) 
+* Through an order form, see instructions [here](#placing_order_order_form)
 
 <a name="placing_order_order_portal"></a>
 ## Placing the order directly in the Order portal
