@@ -44,13 +44,13 @@ Note that re-analysis is only possible of **samples from the same customer numbe
 ### Adding samples to the case
 1. Press _Add sample_, next to the name of the case/family
 2. To add an existing sample to the case:
-   * Start typing the Sample Name of a previous sample in the case. 
+   * Start typing the Sample Name of the existing sample
    * When the sample appears in a dropdown list called "**Existing samples**", select the correct sample. Now all fields should be marked grey for the sample. Press _Save_.
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample2.png)
 
 3. Perform the previous step for additional existing samples.
-4. To add a new sample to the case:
+4. If you wish to add a new sample to the case:
    * Press _Add sample_ 
    * Fill in all sample information required
 5. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father
@@ -66,7 +66,7 @@ Note that re-analysis is only possible of **samples from the same customer numbe
 2. If you wish to add new samples for the analysis, add them to the order form.
    * Use new, unique _Case IDs_. **Note!** The ID _cannot_ be identical to previous orders!
    * If the order is for **MIP analysis**, do not add any relations (e.g. mother and father) in the orderform. It will be added in a later step.
-3. If you wish to add already existing samples to the order, they will be added in the Order portal. 
+3. If you wish to add already existing samples to the order, it's easiest done directly in the Order portal. 
 4. Go to the Order portal and upload the order form by using the _upload order form_ button.
 4. Edit the order in the Order portal, through finding the already existing samples to be added to the case:
    * Press _Add sample_
@@ -77,4 +77,7 @@ Note that re-analysis is only possible of **samples from the same customer numbe
 
    * Press _Save_.
 5. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father.
+
+![](https://github.com/Clinical-Genomics/orderportal/blob/master/new_parents2.png)
+
 6. Press _Preview and submit the order_.
