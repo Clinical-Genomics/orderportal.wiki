@@ -35,10 +35,10 @@ There are 2 ways of placing the order:
 5. Press _Preview and submit the order_
 
 <a name="placing_order_order_form"></a>
-## Placing the order through an orderform
-1. Download the orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=7).
-2. Fill in the orderform according to instructions in the "information" tab in the orderform.
-3. Submit your orderform in the Order portal using the _upload orderform_ field. 
+## Placing the order through an order form
+1. Download the order form [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=7).
+2. Fill in the order form according to instructions in the "information" tab in the orderform.
+3. Submit your order form in the Order portal using the _upload orderform_ field. 
 4. Check in the Order portal that all information is correct i.e. there are no red markings for any of the samples. 
    * For single corrections the easiest way to correct it is directly in the Order portal. 
    * If there is a systematic error for several samples, edit the change in the orderform and upload it again.
