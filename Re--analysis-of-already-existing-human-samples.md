@@ -10,7 +10,9 @@ If placing an order for **several tumors to be analyzed with the same germline s
 
 **Re-analysis is possible if different customer are part of the same "Customer group"**. Contact Clinical Genomics through Support System to coordinate the creation of a possible "Customer group". If belonging to the same customer group, it's possible to find and select samples from the other institutes in the  Order portal. You can combine your own and others samples in the same family as you wish, or you can create a new family with other institute samples. To be able to select the samples you need to know the sample name used in the original order.
 
-The order for a re-analysis is placed either directly through the Order portal or through an orderform.
+There are 2 ways of placing the order:
+* **Directly through the Order portal**, see instructions [here](#placing_order_order_portal) 
+* **Through an order form**, see instructions [here](#placing_order_order_form)
 
 ## Placing the order directly in the Order portal
 
