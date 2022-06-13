@@ -50,10 +50,10 @@ Note that re-analysis is only possible of **samples from the same customer numbe
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample2.png)
 
 3. Perform the previous step for additional existing samples.
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/Wiki_seq_analysis_sample.png)
-
-4. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father
+4. To add a new sample to the case:
+   * Press _Add sample_ 
+   * Fill in all sample information required
+5. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father
 
 ![](https://github.com/Clinical-Genomics/orderportal/blob/master/new_parents2.png)
 
@@ -63,11 +63,12 @@ Note that re-analysis is only possible of **samples from the same customer numbe
 <a name="placing_order_order_form"></a>
 ## Placing the order for existing samples (through an order form)
 1. Download the order form [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=4).
-2. Add the new samples in the order form, see more information above where to download and upload the form. 
-   * Create a new, unique _Case ID_. **Note!** The ID _cannot_ be identical to previous orders!
+2. If you wish to add new samples for the analysis, add them to the order form.
+   * Use new, unique _Case IDs_. **Note!** The ID _cannot_ be identical to previous orders!
    * If the order is for **MIP analysis**, do not add any relations (e.g. mother and father) in the orderform. It will be added in a later step.
-3. Submit your order form in the Order portal using the _upload order form_ field. 
-4. Edit the order in the Order portal, through finding the previous samples of the case:
+3. If you wish to add already existing samples to the order, they will be added in the Order portal. 
+4. Go to the Order portal and upload the order form by using the _upload order form_ button.
+4. Edit the order in the Order portal, through finding the already existing samples to be added to the case:
    * Press _Add sample_
    * Start typing the _Sample Name_ of a previous sample in the case. 
    * When the sample appears in a dropdown list called "**Existing samples**", select the correct sample. Now all fileds should be marked grey for the sample. 
@@ -77,48 +78,3 @@ Note that re-analysis is only possible of **samples from the same customer numbe
    * Press _Save_.
 5. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father.
 6. Press _Preview and submit the order_.
-
------
-
-## Placing an order for new samples to an existing case (directly in the Order portal)
-This section is used for example to add parents (or another family member) to an already sequenced sample or to place an order for several tumors to be connected to the same germline sample.
-
-If placing an order for several tumors to be analyzed with the same germline sample, start to place a regular order for one tumor + the germline sample, see instructions above. Then place an additional order for a new tumor sample using the germline sample as an already existing sample. Follow instructions below.
-
-1. Start by fill in the general information for the order (see above for more instructions).
-2. Press _Add family_ 
-3. _Name_ the case/family with a new, unique name. **Note!** The name _cannot_ be identical to previous orders!
-4. To add the previous samples to the new case:
-   * Press _Add sample_ 
-   * Start typing the Sample Name of a previous sample in the case. 
-   * When the sample appears in a dropdown list called "**Existing samples**", select the correct sample. Now all fields should be marked grey for the sample. Press _Save_.
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample2.png)
-
-   * Perform the previous step for additional samples of the old case.
-5. To add a new sample to the case:
-   * Press _Add sample_ 
-   * Fill in all sample information required
-6. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/new_parents2.png)
-
-7. Press _Preview and submit the order_.
-
-## Placing the order for new samples to an existing case (through an orderform)
-1. Add the new samples in the orderform, see more information above where to download and upload the form. 
-   * Create a new, unique _Case ID_. **Note!** The ID _cannot_ be identical to previous orders!
-   * If the order is for **MIP analysis**, do not add any relations (e.g. mother and father) in the orderform. It will be added in a later step.
-4. Upload the orderform in the Order portal 
-5. Edit the order in the Order portal, through finding the previous samples of the case:
-   * Press _Add sample_
-   * Start typing the _Sample Name_ of a previous sample in the case. 
-   * When the sample appears in a dropdown list called "**Existing samples**", select the correct sample. Now all fileds should be marked grey for the sample. 
-
-![](https://github.com/Clinical-Genomics/orderportal/blob/master/existing_sample2.png)
-
-   * Press _Save_.
-5. If the order is for **MIP analysis**, update the relations within the case e.g. mother, father.
-6. Press _Preview and submit the order_.
-
-
