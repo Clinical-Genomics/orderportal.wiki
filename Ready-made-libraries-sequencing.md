@@ -1,8 +1,8 @@
 Description of the ordering procedure for sequencing of sample libraries prepared outside of Clinical Genomics. 
 
-There are 2 ways of placing the order:
-* **Directly through the Order portal**, see instructions [here](#placing_order_order_portal) 
-* **Through an order form**, see instructions [here](#placing_order_order_form)
+**There are 2 ways of placing the order:**
+* Directly through the Order portal, see instructions [here](#placing_order_order_portal) 
+* Through an order form, see instructions [here](#placing_order_order_form)
 
 <a name="placing_order_order_portal"></a>
 ## Placing the order directly in the Order portal
