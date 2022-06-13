@@ -1,7 +1,10 @@
 Description of the ordering procedure for sequencing of sample libraries prepared outside of Clinical Genomics. 
 
-<a name="placing_order_order_portal"></a>
+There are 2 ways of placing the order:
+* **Directly through the Order portal**, see instructions [here](#placing_order_order_portal) 
+* **Through an order form**, see instructions [here](#placing_order_order_form)
 
+<a name="placing_order_order_portal"></a>
 ## Placing the order directly in the Order portal
 
 ### Providing general information about the order
@@ -31,6 +34,7 @@ Description of the ordering procedure for sequencing of sample libraries prepare
 4. Add more _samples_ if needed
 5. Press _Preview and submit the order_
 
+<a name="placing_order_order_form"></a>
 ## Placing the order through an orderform
 1. Download the orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=7).
 2. Fill in the orderform according to instructions in the "information" tab in the orderform.
