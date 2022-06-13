@@ -1,7 +1,10 @@
 Description of the ordering procedure for library preparation, sequencing and fastq file (raw data) delivery of human samples. **Note!** No analysis!
 
-The order is placed either directly through the Orderportal, see instructions [here](###Providing-general-information-about-the-order) or through an orderform, see instructions [here](##Placing-the-order-through-an-orderform). 
+There are 2 ways of placing the order:
+* **Directly through the Orderportal**, see instructions [here](#placing_order_order_portal) 
+* **Through an order form**, see instructions [here](#placing_order_order_form)
 
+<a name="placing_order_order_portal"></a>
 ## Placing the order directly in the Order portal
 
 ### Providing general information about the order
@@ -27,6 +30,7 @@ The order is placed either directly through the Orderportal, see instructions [h
 3. Add more _samples_ if needed
 4. Press _Preview and submit the order_
 
+<a name="placing_order_order_form"></a>
 ## Placing the order through an orderform
 1. Download the orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=4).
 2. Fill in the orderform according to instructions in the "information" tab in the orderform.
