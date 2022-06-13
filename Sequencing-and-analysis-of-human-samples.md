@@ -1,6 +1,8 @@
 Description of the ordering procedure for library preparation, sequencing and analysis of human samples.
 
-The order is placed either directly through the Orderportal, see instructions [here](###Providing-general-information-about-the-order) or through an orderform, see instructions [here](##Placing-the-order-through-an-orderform). 
+The order is placed either directly through the Orderportal, see instructions [here](## Placing the order directly in the Order portal) or through an orderform, see instructions [here](## Placing the order through an orderform). 
+
+If placing an order for several tumors to be analyzed with the same germline sample, start to place an order for one tumor + the germline sample, followingg the instructions below and then place an additional order for a new tumor sample using the germline sample as an already existing sample, through following the instructions in [Re-analysis of already existing human samples](https://github.com/Clinical-Genomics/orderportal/wiki/Re--analysis-of-already-existing-human-samples).
 
 ## Placing the order directly in the Order portal
 
