@@ -12,8 +12,8 @@ To use the orderportal you need to be a **registered user**. If you are not a us
 
 * **[Sequencing and analysis of human samples](https://github.com/Clinical-Genomics/orderportal/wiki/Sequencing-and-analysis-of-human-samples)**
 
-* **[Externally sequenced samples for analysis](https://github.com/Clinical-Genomics/orderportal/wiki/Externally-sequenced-samples)**
-   * Order for analysis of samples sequenced outside of Clinical Genomics. The fastq files need to be provided before analysis can take place.
+* **[Externally sequenced human samples for analysis](https://github.com/Clinical-Genomics/orderportal/wiki/Externally-sequenced-human-samples)**
+   * Order for analysis of human samples sequenced outside of Clinical Genomics. The fastq files need to be provided before analysis can take place.
 
 * **[Sequencing and fastq delivery of human samples](https://github.com/Clinical-Genomics/orderportal/wiki/Sequencing-and-fastq-delivery-of-human-samples)**
    * Library preparation and sequencing will be performed, NO analysis. 
