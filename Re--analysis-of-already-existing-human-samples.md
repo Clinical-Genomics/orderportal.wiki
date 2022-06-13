@@ -1,14 +1,12 @@
 Description of the ordering procedure for:
-- New analysis of already analyzed human samples
+- New analysis of already analyzed samples
 - New analysis of a case due to addition of new samples to the case
 - New analysis of a case due to changes in the case structure
 - New analysis of a case due to updated or new Gene list in MIP 
 
 If placing an order for **several tumors to be analyzed with the same germline sample**, start to place a regular order for one tumor + the germline sample, see [Sequencing and analysis of human samples](https://github.com/Clinical-Genomics/orderportal/wiki/Sequencing-and-analysis-of-human-samples). Then place an additional order for a new tumor sample using the germline sample as an already existing sample. Follow instructions below.
 
-**Re-analysis only possible of cases from the same customer number (institute).** If the re-analysis is for samples from another customer number/institute the existing samples won't be visible in the Order portal to be ordered. Instead the request should go through opening a new ticket in Support System or as a request through Scout.
-
-**Re-analysis is possible if different customer are part of the same "Customer group"**. Contact Clinical Genomics through Support System to coordinate the creation of a possible "Customer group". If belonging to the same customer group, it's possible to find and select samples from the other institutes in the  Order portal. You can combine your own and others samples in the same family as you wish, or you can create a new family with other institute samples. To be able to select the samples you need to know the sample name used in the original order.
+Note that re-analysis is only possible of **samples from the same customer number**. If the re-analysis is for samples from another customer number the existing samples won't be visible in the Order portal to be selected. Those requests should instead go through [Support System](https://clinical-scilifelab.supportsystem.com/open.php) or as a request through [Scout](https://scout.scilifelab.se). The re-analysis is possible if the two customer numbers are part of the same **Customer group**. Contact Clinical Genomics through Support System to coordinate the creation of a Customer group.
 
 There are 2 ways of placing the order:
 * **Directly through the Order portal**, see instructions [here](#placing_order_order_portal) 
