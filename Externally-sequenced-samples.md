@@ -1,8 +1,8 @@
 Description of the ordering procedure for analysis of samples sequenced outside Clinical Genomics. **Note!** The files must be transferred to Clinical Genomics delivery server Caesar.
 
-There are 2 ways of placing the order:
-* **Directly through the Order portal**, see instructions [here](#placing_order_order_portal) 
-* **Through an order form**, see instructions [here](#placing_order_order_form)
+**There are 2 ways of placing the order:**
+* Directly through the Order portal, see instructions [here](#placing_order_order_portal) 
+* Through an order form, see instructions [here](#placing_order_order_form)
 
 <a name="placing_order_order_portal"></a>
 ## Placing the order directly in the Order portal
