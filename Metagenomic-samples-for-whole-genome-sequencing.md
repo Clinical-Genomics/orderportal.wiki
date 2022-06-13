@@ -1,6 +1,8 @@
 Description of the ordering procedure for metagenome samples for whole genome sequencing with raw data delivery.
 
-The order is placed either directly through the Order portal or through an order form, see instructions below. 
+There are 2 ways of placing the order (see instructions below):
+* **Directly through the Order portal**
+* **Through an order form**
 
 ## Placing the order directly in the Order portal
 
