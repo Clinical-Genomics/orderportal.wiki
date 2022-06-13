@@ -1,7 +1,10 @@
 Description of the ordering procedure for microbial samples for whole genome sequencing with raw data delivery or with microSALT analysis. 
 
-The order is placed either directly through the Orderportal, see instructions [here](###Providing-general-information-about-the-order) or through an orderform, see instructions [here](##Placing-the-order-through-an-orderform). 
+There are 2 ways of placing the order:
+* **Directly through the Order portal**, see instructions [here](#placing_order_order_portal) 
+* **Through an order form**, see instructions [here](#placing_order_order_form)
 
+<a name="placing_order_order_portal"></a>
 ## Placing the order directly in the Order portal
 
 ### Providing general information about the order
@@ -26,10 +29,11 @@ The order is placed either directly through the Orderportal, see instructions [h
 5. Add more _samples_ if needed
 6. Press _Preview and submit the order_
 
-## Placing the order through an orderform
-1. Download the orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=9).
-2. Fill in the orderform according to instructions in the "information" tab in the orderform.
-3. Submit your orderform in the Order portal using the _upload orderform_ field. 
+<a name="placing_order_order_form"></a>
+## Placing the order through an order form
+1. Download the order form [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=9).
+2. Fill in the order form according to instructions in the "information" tab in the orderform.
+3. Submit your order form in the Order portal using the _upload orderform_ field. 
 4. Check in the Order portal that all information is correct i.e. there are no red markings for any of the samples. 
    * For single corrections the easiest way to correct it is directly in the Order portal. 
    * If there is a systematic error for several samples, edit the change in the orderform and upload it again.
