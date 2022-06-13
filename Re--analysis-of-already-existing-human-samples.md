@@ -4,7 +4,7 @@ Description of the ordering procedure for:
 - New analysis of a case due to changes in the case structure
 - New analysis of a case due to updated or new Gene list in MIP 
 
-If placing an order for **several tumors to be analyzed with the same germline sample**, start to place a regular order for one tumor + the germline sample, see instructions in the page called "Sequencing and analysis of human samples". Then place an additional order for a new tumor sample using the germline sample as an already existing sample. Follow instructions below.
+If placing an order for **several tumors to be analyzed with the same germline sample**, start to place a regular order for one tumor + the germline sample, see [Sequencing and analysis of human samples](https://github.com/Clinical-Genomics/orderportal/wiki/Sequencing-and-analysis-of-human-samples). Then place an additional order for a new tumor sample using the germline sample as an already existing sample. Follow instructions below.
 
 **Re-analysis only possible of cases from the same customer number (institute).** If the re-analysis is for samples from another customer number/institute the existing samples won't be visible in the Order portal to be ordered. Instead the request should go through opening a new ticket in Support System or as a request through Scout.
 
