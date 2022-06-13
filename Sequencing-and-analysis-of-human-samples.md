@@ -1,9 +1,10 @@
 Description of the ordering procedure for library preparation, sequencing and analysis of human samples.
 
-The order is placed either directly through the Orderportal, see instructions [here](##Placing-the-order-directly-in-the-Order-portal) or through an orderform, see instructions [here](##Placing-the-order-through-an-orderform). 
+The order is placed either directly through the Orderportal, see instructions [here](#placing_order_order_portal) or through an orderform, see instructions [here](##Placing-the-order-through-an-orderform). 
 
 If placing an order for several tumors to be analyzed with the same germline sample, start to place an order for one tumor + the germline sample, followingg the instructions below and then place an additional order for a new tumor sample using the germline sample as an already existing sample, through following the instructions in [Re-analysis of already existing human samples](https://github.com/Clinical-Genomics/orderportal/wiki/Re--analysis-of-already-existing-human-samples).
 
+<a name="placing_order_order_portal"></a>
 ## Placing the order directly in the Order portal
 
 ### Providing general information about the order
@@ -56,10 +57,11 @@ If placing an order for several tumors to be analyzed with the same germline sam
 4. Add more _families/samples_ if needed
 5. Press _Preview and submit the order_
 
-## Placing the order through an orderform
-1. Download the orderform [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=4).
-2. Fill in the orderform according to instructions in the "information" tab in the orderform.
-3. Submit your orderform in the Order portal using the _upload orderform_ field. 
+<a name="placing_order_order_form"></a>
+## Placing the order through an order form
+1. Download the order form [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=4).
+2. Fill in the order form according to instructions in the "information" tab in the orderform.
+3. Submit your order form in the Order portal using the _upload order form_ field. 
 4. Check in the Order portal that all information is correct i.e. there are no red markings for any of the samples. 
    * For single corrections the easiest way to correct it is directly in the Order portal. 
    * If there is a systematic error for several samples, edit the change in the orderform and upload it again.
