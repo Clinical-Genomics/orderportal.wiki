@@ -18,12 +18,12 @@ To use the orderportal you need to be a **registered user**. If you are not a us
 * **[Sequencing and fastq delivery of human samples](https://github.com/Clinical-Genomics/orderportal/wiki/Sequencing-and-fastq-delivery-of-human-samples)**
    * Library preparation and sequencing will be performed, NO analysis. 
 
-* **[Ready-made libraries (RML) sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/Ready-made-libraries)**
+* **[Ready-made libraries (RML) sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/Ready-made-libraries-sequencing)**
    * Only sequencing will be performed, no library preparation and no analysis. 
 
-* **[Microbial samples for whole genome sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/Microbial-samples)**
+* **[Microbial samples for whole genome sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/Microbial-samples-for-whole-genome-sequencing)**
 
-* **[Metagenomic samples for whole genome sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/Metagenomic-samples)**
+* **[Metagenomic samples for whole genome sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/Metagenomic-samples-for-whole-genome-sequencing)**
 
 * **[SARS-CoV-2 samples for sequencing](https://github.com/Clinical-Genomics/orderportal/wiki/SARS-CoV2-samples)**
 
