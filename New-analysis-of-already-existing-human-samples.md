@@ -33,14 +33,17 @@ Note that re-analysis is only possible of **samples from the same customer numbe
 5. Add an optional _Comment_ for the order
 6. Press _Save_
 
-### Ordering a rerun of an already existing case
 
-You can order a rerun of a previously existing case including and the original samples and setting unchanged. In case you need to change the case name, priority, create a new case including existing samples or order re-analysis of individual samples please follow the next section - [Ordering a new case including existing samples or a re-analysis of individual samples](#ordering-a-new-case-including-existing-samples-or-a-re-analysis-of-individual-samples).
+If you want to order a rerun of an already existing case including all its original samples and case settings unchanged, follow the instructions in section [ordering a rerun of an already existing case](#ordering-a-rerun-of-an-already-existing-case).
+
+In case you need to change the case name or delivery priority, create a new case including existing samples or order a re-analysis of individual samples please follow the instructions in section [ordering a new case including existing samples or a re-analysis of individual samples](#ordering-a-new-case-including-existing-samples-or-a-re-analysis-of-individual-samples).
+
+### Ordering a rerun of an already existing case
 
 1. Press _Add family_ 
 2. To add an existing case to the order:
    * Type the name of the existing case 
-   * When the case appears in a dropdown list under "**Existing families**", select the correct case. Now the samples from that case appear in the order with all fields should be marked grey for the sample.
+   * When the case appears in a dropdown list under "**Existing families**", select the correct case. Now the samples from that case appear in the order with all fields marked grey.
 3. Press _Save_.
 4. For **MIP analysis**, you can edit the _Gene panels_ by selecting them from the dropdown list. 
    * You can select one panel or several panels
