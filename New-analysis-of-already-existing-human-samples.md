@@ -33,9 +33,9 @@ Note that re-analysis is only possible of **samples from the same customer numbe
 5. Add an optional _Comment_ for the order
 6. Press _Save_
 
-### Ordering a rerun of a previously existing case
+### Ordering a rerun of an already existing case
 
-You can order a rerun of a previously existing case including and the original samples and setting unchanged. In case you need to change the case name, priority, create a new case including existing samples or order re-analysis of individual samples please follow the next section [Ordering a new case including existing samples or a re-analysis of individual samples](#ordering-a-new-case-including-existing-samples-or-a-re-analysis-of-individual-samples).
+You can order a rerun of a previously existing case including and the original samples and setting unchanged. In case you need to change the case name, priority, create a new case including existing samples or order re-analysis of individual samples please follow the next section - [Ordering a new case including existing samples or a re-analysis of individual samples](#ordering-a-new-case-including-existing-samples-or-a-re-analysis-of-individual-samples).
 
 1. Press _Add family_ 
 2. To add an existing case to the order:
