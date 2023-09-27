@@ -33,7 +33,23 @@ Note that re-analysis is only possible of **samples from the same customer numbe
 5. Add an optional _Comment_ for the order
 6. Press _Save_
 
-### Providing information about the case/family
+### Ordering a rerun of a previously existing case
+
+You can order a rerun of a previously existing case including and the original samples and setting unchanged. In case you need to change the case name, priority, create a new case including existing samples or order re-analysis of individual samples please follow the next section [Ordering a new case including existing samples or a re-analysis of individual samples](#ordering-a-new-case-including-existing-samples-or-a-re-analysis-of-individual-samples).
+
+1. Press _Add family_ 
+2. To add an existing case to the order:
+   * Type the name of the existing case 
+   * When the case appears in a dropdown list under "**Existing families**", select the correct case. Now the samples from that case appear in the order with all fields should be marked grey for the sample.
+3. Press _Save_.
+4. For **MIP analysis**, you can edit the _Gene panels_ by selecting them from the dropdown list. 
+   * You can select one panel or several panels
+   * If your gene panel is missing from the dropdown list, please contact us.
+
+
+### Ordering a new case including existing samples or a re-analysis of individual samples
+
+#### Providing information about the case/family
 1. Press _Add family_ 
 2. _Name_ the case/family. **Note!** The case/family name needs to be unique from the previous order!
 3. Select _Priority_ from the dropdown list (according to your contract or agreement)
@@ -41,7 +57,7 @@ Note that re-analysis is only possible of **samples from the same customer numbe
    * You can select one panel or several panels
    * If your gene panel is missing from the dropdown list, please contact us.
 
-### Adding samples to the case
+#### Adding samples to the case
 1. Press _Add sample_, next to the name of the case/family
 2. To add an existing sample to the case:
    * Start typing the Sample Name of the existing sample
@@ -61,6 +77,7 @@ Note that re-analysis is only possible of **samples from the same customer numbe
 6. Press _Preview and submit the order_
 
 <a name="placing_order_order_form"></a>
+
 ## Placing the order for existing samples (through an order form)
 1. Download the order form [here](https://clinical-scilifelab.supportsystem.com/kb/faq.php?id=4).
 2. If you wish to add new samples for the analysis, add them to the order form.
